@@ -178,9 +178,6 @@
   .links { display: grid; gap: 10px; }
   .link { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: var(--radius); background: var(--faint); border: 1px solid var(--line); transition: border-color .15s; }
   .link:hover { border-color: var(--volt); }
-  .link.primary { background: var(--volt); color: var(--black); border-color: var(--volt); }
-  .link.primary .d { color: var(--ink-muted); }
-  .link.primary .ico { background: var(--black); color: var(--volt); }
   .ico { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--line); flex: none; }
   .ico svg { width: 22px; height: 22px; }
   .link .t { font-weight: 800; }
@@ -266,17 +263,16 @@
     .gal figure:hover { box-shadow: 0 0 0 2px var(--volt); }
     .pr:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(14,14,14,.35); }
     .pr:hover .t { color: var(--volt); }
-    .link:not(.primary):hover { background: var(--volt); color: var(--black); border-color: var(--volt); transform: translateY(-2px); }
-    .link:not(.primary):hover .d { color: rgba(14,14,14,.66); }
-    .link:not(.primary):hover .ico { background: var(--black); color: var(--volt); }
-    .link.primary:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(212,255,58,.3); }
+    .link:hover { background: var(--volt); color: var(--black); border-color: var(--volt); transform: translateY(-2px); }
+    .link:hover .d { color: rgba(14,14,14,.66); }
+    .link:hover .ico { background: var(--black); color: var(--volt); }
     .tl2 li:hover { background: rgba(212,255,58,.06); box-shadow: inset 3px 0 0 var(--volt); padding-left: 14px; }
     .tl2 li:hover .t { color: var(--volt); }
     .bg-col li:hover { color: var(--white); box-shadow: inset 3px 0 0 var(--volt); padding-left: 12px; }
   }
   .svc:active, .step:active, .post:active, .review:active, .work:active { border-color: var(--volt) !important; box-shadow: 0 0 0 1px var(--volt), 0 8px 24px rgba(212,255,58,.22); transform: scale(.99); }
-  .link:not(.primary):active { background: var(--volt); color: var(--black); border-color: var(--volt); }
-  .link:not(.primary):active .d { color: rgba(14,14,14,.66); }
+  .link:active { background: var(--volt); color: var(--black); border-color: var(--volt); }
+  .link:active .d { color: rgba(14,14,14,.66); }
   .field figure:active .im, .gal figure:active { box-shadow: 0 0 0 2px var(--volt); }
   .tl2 li:active { box-shadow: inset 3px 0 0 var(--volt); }
 </style>

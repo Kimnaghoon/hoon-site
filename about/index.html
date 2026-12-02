@@ -74,6 +74,14 @@
   .gal figure { position: relative; }
   .gal figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 14px 12px; font-size: 12px; font-weight: 700; background: linear-gradient(transparent, rgba(0,0,0,.8)); }
   .story { padding: 0 0 80px; }
+  .reel { overflow: hidden; margin: 0 0 40px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+  .reel-track { display: flex; gap: 10px; width: max-content; animation: reel 40s linear infinite; }
+  .reel:hover .reel-track { animation-play-state: paused; }
+  .reel img { height: 180px; width: 240px; object-fit: cover; border-radius: 14px; display: block; filter: grayscale(.2); transition: filter .2s, box-shadow .2s; }
+  .reel img:hover { filter: none; box-shadow: 0 0 0 2px var(--volt); }
+  @keyframes reel { to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) { .reel-track { animation: none; } .reel { overflow-x: auto; } }
+  @media (min-width: 960px) { .reel { margin-top: 28px; } .reel img { height: 200px; width: 260px; } }
   .tl2 { list-style: none; margin: 0; padding: 0; }
   .tl2 li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); }
   .tl2 li:last-child { border-bottom: 1px solid var(--line); }
@@ -199,6 +207,7 @@
   <section class="essay"><div class="container" id="essay"></div></section>
 
   <section class="story">
+    <div class="reel" id="reel" aria-hidden="true"><div class="reel-track" id="reel-track"></div></div>
     <div class="container">
       <div><div class="num">MY STORY</div><h2>걸어온 길</h2></div>
       <ul class="tl2" id="story"></ul>
@@ -270,6 +279,7 @@
     <div class="blk"><div><div class="idx">${String(i + 1).padStart(2, '0')}</div><h3>${esc(e.h)}</h3>${e.img ? `<div class="pic"><img src="../${esc(e.img)}" alt="${esc(e.alt || '')}" loading="lazy"></div><div class="cap">${esc(e.alt || '')}</div>` : ''}</div><div>${e.p.map(x => `<p>${esc(x)}</p>`).join('')}</div></div>`).join('');
   $('story').innerHTML = (a.story || []).map(t => `<li><span class="y">${esc(t.year)}</span><span><div class="t">${esc(t.title)}</div><div class="d">${esc(t.text)}</div></span></li>`).join('');
   if ((a.gallery || []).length) { $('gallery').innerHTML = a.gallery.map(g => `<figure><img src="../${esc(g.img)}" alt="${esc(g.alt || '')}" loading="lazy"${g.pos ? ` style="object-position:${esc(g.pos)}"` : ''}><figcaption>${esc(g.alt || '')}</figcaption></figure>`).join(''); $('gallery-sec').hidden = false; }
+  if ((a.storyReel || []).length) { const im = a.storyReel.map(src => `<img src="../${esc(src)}" alt="" loading="lazy">`).join(''); $('reel-track').innerHTML = im + im; } else { $('reel').remove(); }
   const ph = a.philosophy || {};
   $('ph-title').innerHTML = lines(ph.title || '');
   $('ph-lead').textContent = ph.lead || '';
