@@ -51,7 +51,7 @@ try {
     const hrefs = [...new Set([...chunk.matchAll(/href=["']([^"']+)["']/g)].map(m => m[1])
       .map(h => h.startsWith('http') ? h : base + (h.startsWith('/') ? '' : '/') + h)
       .filter(h => h.startsWith(base)))].slice(0, 8);
-    const meta = (html, p) => decode((html.match(new RegExp(`<meta[^>]+property=["']${p}["'][^>]+content=["']([^"']*)["']`)) || [])[1] || '');
+    const meta = (html, p) => decode((html.match(new RegExp(`<meta[^>]+property=["']${p}["'][^>]+content=(["'])([\\s\\S]*?)\\1`)) || [])[2] || '').replace(/&#x27;|&#039;/g, "'");
     for (const url of hrefs) {
       const html = await (await fetch(url, UA)).text();
       const title = meta(html, 'og:title');
