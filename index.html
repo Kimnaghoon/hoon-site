@@ -111,6 +111,20 @@
   .volt-band .num { color: var(--black); }
   .volt-band .more { color: var(--ink-muted); }
   .reviews { display: grid; gap: 12px; }
+  .blogs { margin-top: 36px; }
+  .blogs-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+  .blogs-head b { font-size: 18px; }
+  .blogs-head a { font-size: 14px; color: var(--muted); }
+  .blogs-head a:hover { color: var(--volt); }
+  .blog-list { display: grid; gap: 8px; }
+  .blog { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: var(--radius); background: var(--faint); border: 1px solid var(--line); transition: border-color .2s, transform .2s, box-shadow .2s; }
+  .blog .bt { font-weight: 800; font-size: 15px; line-height: 1.5; word-break: keep-all; }
+  .blog .bm { font-size: 13px; color: var(--muted); }
+  @media (hover: hover) { .blog:hover { border-color: var(--volt); transform: translateY(-2px); box-shadow: 0 0 0 1px var(--volt); } .blog:hover .bt { color: var(--volt); } }
+  .blog:active { border-color: var(--volt); }
+  .more-reviews { margin-top: 20px; width: 100%; }
+  @media (min-width: 720px) { .blog-list { grid-template-columns: repeat(2, 1fr); } .more-reviews { width: auto; } }
+  @media (min-width: 960px) { .reviews { grid-template-columns: repeat(3, 1fr) !important; } }
   .review { background: var(--black); color: var(--white); border-radius: var(--radius); padding: 26px 24px; display: flex; flex-direction: column; gap: 18px; }
   .review .q { font-family: var(--label); font-size: 56px; line-height: .6; color: var(--volt); height: 22px; }
   .review p { margin: 0; font-size: 17px; font-weight: 500; word-break: keep-all; }
@@ -344,6 +358,11 @@
     <div class="container">
       <div class="sec-head"><div><div class="num">05 · REVIEWS</div><h2>먼저 경험한 분들의 이야기</h2></div></div>
       <div class="reviews dark" id="review-list"></div>
+      <div class="blogs" id="blog-wrap" hidden>
+        <div class="blogs-head"><b>블로그 후기</b><a id="blog-more" target="_blank" rel="noopener">네이버 블로그에서 더 보기 ↗</a></div>
+        <div class="blog-list" id="blog-list"></div>
+      </div>
+      <a class="btn more-reviews" id="more-reviews" target="_blank" rel="noopener" hidden>네이버 예약 리뷰 전체 보기 ↗</a>
     </div>
   </section>
 
@@ -351,7 +370,7 @@
     <div class="container">
       <div class="sec-head"><div><div class="num">06 · CONTENT</div><h2>글로 나누는 생각</h2></div><a class="more" href="https://craz-hoon.tistory.com/" target="_blank" rel="noopener">저널 전체 보기 →</a></div>
       <div class="content-grid">
-        <div class="book"><div class="lb">E-BOOK</div><div class="t">《통증의 도미노를<br>끊어라》</div><div class="d">시즌1 운동사슬 · 시즌2 구조적 상호의존</div></div>
+        <a class="book" href="https://www.yes24.com/Product/Search?query=%ED%86%B5%EC%A6%9D%EC%9D%98%20%EB%8F%84%EB%AF%B8%EB%85%B8%EB%A5%BC%20%EB%81%8A%EC%96%B4%EB%9D%BC" target="_blank" rel="noopener"><div class="lb">E-BOOK</div><div class="t">《통증의 도미노를<br>끊어라》</div><div class="d">시즌1 운동사슬 · 시즌2 구조적 상호의존</div><div class="d" style="margin-top:8px">예스24 · 밀리의 서재 · 부크크 · 보러 가기 ↗</div></a>
         <div class="posts" id="post-list"></div>
       </div>
     </div>
@@ -475,6 +494,13 @@ async function init() {
       <div class="meta">${r.tag ? `<span class="pill">${esc(r.tag)}</span>` : ''}<span>${esc(r.name)}</span>${r.source ? `<span>· ${esc(r.source)}</span>` : ''}${r.date ? `<span>· ${esc(r.date)}</span>` : ''}</div>
     </div>`).join('');
   if (!reviews.length) $('reviews').classList.add('hidden');
+  const nq = q => `https://search.naver.com/search.naver?ssc=tab.blog.all&query=${encodeURIComponent(q)}`;
+  if ((site.blogReviews || []).length) {
+    $('blog-list').innerHTML = site.blogReviews.map(b => `<a class="blog" href="${esc(b.url || nq(b.title))}" target="_blank" rel="noopener"><span class="bt">${esc(b.title)}</span><span class="bm">${esc(b.blog)}${b.date ? ' · ' + esc(b.date) : ''}</span></a>`).join('');
+    $('blog-more').href = nq('스포츠 컨디셔닝 서폿 김낙훈');
+    $('blog-wrap').hidden = false;
+  }
+  if (site.reviews?.moreUrl) { $('more-reviews').href = site.reviews.moreUrl; $('more-reviews').hidden = false; }
 
   // 운동 저널
   const feed = await getJSON('data/posts.json');

@@ -87,8 +87,8 @@
     "items": [
       {
         "label": "통증의 도미노를 끊어라 (전자책)",
-        "url": "",
-        "desc": "판매 페이지 링크를 넣으세요"
+        "url": "https://www.yes24.com/Product/Search?query=%ED%86%B5%EC%A6%9D%EC%9D%98%20%EB%8F%84%EB%AF%B8%EB%85%B8%EB%A5%BC%20%EB%81%8A%EC%96%B4%EB%9D%BC",
+        "desc": "예스24 · 밀리의 서재 · 부크크 전자책"
       },
       {
         "label": "제가 쓰는 장비·보충제",
@@ -109,7 +109,8 @@
   },
   "instagramEmbeds": [],
   "reviews": {
-    "sheetCsvUrl": ""
+    "sheetCsvUrl": "",
+    "moreUrl": "https://m.booking.naver.com/booking/13/bizes/1198039/items/7911190?area=ple&lang=ko&tab=review&theme=place"
   },
   "eyebrow": "KIM NAGHOON · MOVEMENT · SPORTS CONDITIONING",
   "nameEn": "KIM NAGHOON",
@@ -174,6 +175,48 @@
       "img": "assets/img/coach-4.jpg",
       "t": "선수 컨디셔닝",
       "d": "역도 선수 회복 · 스트레칭"
+    }
+  ],
+  "blogReviews": [
+    {
+      "blog": "엔티제의 즐거운 인생",
+      "title": "안산 스포츠 컨디셔닝 서폿 후기 | 김낙훈 코치님께 받은 전문적인 근막이완",
+      "date": "2026-11"
+    },
+    {
+      "blog": "뚜루비의 세상 사는 이야기",
+      "title": "[경기/안산] 안산 크로스핏 통증 관리 스포츠 컨디셔닝 서폿 안산점",
+      "date": "2026-11"
+    },
+    {
+      "blog": "Dodolala",
+      "title": "안산 고잔동 스트레칭 스포츠 컨디셔닝 서폿 안산점, 허리 통증이 있는 엄마를",
+      "date": "2026-11"
+    },
+    {
+      "blog": "아이언라이프씨의 탐방기",
+      "title": "[안산 체형교정&통증관리] 어깨 통증과 날개뼈 소리 잡은 스포츠 컨디셔닝 서폿",
+      "date": "2026-10"
+    },
+    {
+      "blog": "Ttrudi의 일상",
+      "title": "[안산 고잔동 체형교정] 노트북 작업으로 지친 허리·다리 통증 탈출기",
+      "date": "2026-10"
+    },
+    {
+      "blog": "준모씨의 놀고 먹고 사는 곳",
+      "title": "진짜 가보세요. 직장인, 운동인 교정 및 케어 강추 스포츠 컨디셔닝 서폿 안산점",
+      "date": "2026-10"
+    },
+    {
+      "blog": "에끌라의 반짝이는리뷰",
+      "title": "1:1 맞춤관리 스포츠 컨디셔닝 서폿 안산점 방문",
+      "date": "2026-09"
+    },
+    {
+      "blog": "민콩이의일상",
+      "title": "축구가 취미인 체육인 맞춤 케어 | 안산 바디관리·자세교정 스포츠 컨디셔닝 서폿",
+      "date": "2026-09"
     }
   ]
 }
