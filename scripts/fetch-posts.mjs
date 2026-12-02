@@ -42,19 +42,21 @@ try {
   const base = new URL(rss).origin;
   const UA = { headers: { 'User-Agent': 'Mozilla/5.0 (personal-site reader)' } };
   const home = await (await fetch(base + '/', UA)).text();
-  const i = home.indexOf('인기글');
+  let i = home.search(/id=["']popular["']/);
+  if (i < 0) i = home.indexOf('<h2>인기글</h2>');
   if (i >= 0) {
-    let chunk = home.slice(i, i + 15000);
-    const end = chunk.slice(10).search(/최근글|최근댓글|최근 댓글|공지사항/);
-    if (end > 0) chunk = chunk.slice(0, end + 10);
+    let chunk = home.slice(i);
+    const end = chunk.indexOf('</ul>');
+    if (end > 0) chunk = chunk.slice(0, end);
     const hrefs = [...new Set([...chunk.matchAll(/href=["']([^"']+)["']/g)].map(m => m[1])
       .map(h => h.startsWith('http') ? h : base + (h.startsWith('/') ? '' : '/') + h)
-      .filter(h => h.startsWith(base) && /\/(entry\/|\d+(?:[?#]|$))/.test(h)))].slice(0, 8);
+      .filter(h => h.startsWith(base)))].slice(0, 8);
     const meta = (html, p) => decode((html.match(new RegExp(`<meta[^>]+property=["']${p}["'][^>]+content=["']([^"']*)["']`)) || [])[1] || '');
     for (const url of hrefs) {
       const html = await (await fetch(url, UA)).text();
       const title = meta(html, 'og:title');
       const cat = decode((html.match(/"categoryLabel"\s*:\s*"([^"]*)"/) || [])[1] || '').replace(/\\\//g, '/');
+      console.log('인기글 후보:', title, '| 카테고리:', cat || '(없음)');
       if (cat && excludeCategories.length && startsWithAny([cat], excludeCategories)) continue;
       const pub = meta(html, 'article:published_time');
       popular.push({
