@@ -279,7 +279,7 @@
     <div class="blk"><div><div class="idx">${String(i + 1).padStart(2, '0')}</div><h3>${esc(e.h)}</h3>${e.img ? `<div class="pic"><img src="../${esc(e.img)}" alt="${esc(e.alt || '')}" loading="lazy"></div><div class="cap">${esc(e.alt || '')}</div>` : ''}</div><div>${e.p.map(x => `<p>${esc(x)}</p>`).join('')}</div></div>`).join('');
   $('story').innerHTML = (a.story || []).map(t => `<li><span class="y">${esc(t.year)}</span><span><div class="t">${esc(t.title)}</div><div class="d">${esc(t.text)}</div></span></li>`).join('');
   if ((a.gallery || []).length) { $('gallery').innerHTML = a.gallery.map(g => `<figure><img src="../${esc(g.img)}" alt="${esc(g.alt || '')}" loading="lazy"${g.pos ? ` style="object-position:${esc(g.pos)}"` : ''}><figcaption>${esc(g.alt || '')}</figcaption></figure>`).join(''); $('gallery-sec').hidden = false; }
-  if ((a.storyReel || []).length) { const im = a.storyReel.map(src => `<img src="../${esc(src)}" alt="" loading="lazy">`).join(''); $('reel-track').innerHTML = im + im; } else { $('reel').remove(); }
+  if ((a.storyReel || []).length) { const im = a.storyReel.map(src => `<img src="../${esc(src)}" alt="">`).join(''); $('reel-track').innerHTML = im + im; } else { $('reel').remove(); }
   const ph = a.philosophy || {};
   $('ph-title').innerHTML = lines(ph.title || '');
   $('ph-lead').textContent = ph.lead || '';
