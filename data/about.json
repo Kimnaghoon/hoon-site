@@ -123,13 +123,6 @@
   },
   "works": [
     {
-      "label": "BOOK",
-      "title": "《통증의 도미노를 끊어라》",
-      "text": "시즌1 운동사슬, 시즌2 구조적 상호의존. 통증을 사슬로 읽는 법을 담은 전자책 시리즈입니다. 부크크에서 시즌1·2를 볼 수 있어요.",
-      "url": "https://bookk.co.kr/search?keywords=%EA%B9%80%EB%82%99%ED%9B%88&page=1",
-      "img": "assets/img/study.jpg"
-    },
-    {
       "label": "STUDY",
       "title": "안산 연합 스터디",
       "text": "무브릿지와 함께 지역 트레이너·치료사가 같이 공부하는 연합 스터디를 주최합니다.",
@@ -148,7 +141,7 @@
       "title": "운동 저널",
       "text": "스포츠과학 논문과 뉴스를 읽고 현장 관점을 더해 티스토리에 꾸준히 기록합니다.",
       "url": "https://craz-hoon.tistory.com/",
-      "img": "assets/img/lecture.jpg"
+      "img": "assets/img/study.jpg"
     }
   ],
   "lists": [

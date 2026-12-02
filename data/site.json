@@ -37,18 +37,6 @@
       "primary": true
     },
     {
-      "type": "instagram",
-      "handle": "craz_hoon",
-      "label": "개인 계정",
-      "desc": "훈련 · 대회 · 일상 기록"
-    },
-    {
-      "type": "instagram",
-      "handle": "hooncoach.lap",
-      "label": "AI 릴스 정보 계정",
-      "desc": "몸과 움직임에 대한 짧은 정보 릴스"
-    },
-    {
       "type": "blog",
       "url": "https://craz-hoon.tistory.com/",
       "label": "운동 저널 (티스토리)",
@@ -85,11 +73,6 @@
   "support": {
     "note": "아래 링크는 선택 항목입니다. 비워두면 화면에 나오지 않습니다.",
     "items": [
-      {
-        "label": "통증의 도미노를 끊어라 (전자책)",
-        "url": "https://bookk.co.kr/search?keywords=%EA%B9%80%EB%82%99%ED%9B%88&page=1",
-        "desc": "부크크에서 시즌1·2 보기"
-      },
       {
         "label": "제가 쓰는 장비·보충제",
         "url": "",
