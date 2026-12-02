@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>김낙훈은 누구인가</title>
+<meta name="description" content="역도 선수 출신, 보디빌딩 선수, 스포츠 컨디셔닝 서폿 매니저 김낙훈의 이야기.">
+<meta property="og:title" content="김낙훈은 누구인가?">
+<meta property="og:description" content="바벨에서 배운 몸, 통증의 도미노를 끊는 코치.">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@400;500;700;800&family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0e0e0e; --volt: #d4ff3a; --white: #ffffff;
+    --muted: rgba(255,255,255,.74); --faint: rgba(255,255,255,.08); --line: rgba(255,255,255,.14);
+    --ink-muted: rgba(14,14,14,.66); --ink-line: rgba(14,14,14,.18);
+    --display: "Black Han Sans", "Gothic A1", sans-serif; --label: Anton, "Gothic A1", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--black); color: var(--white); font-family: "Gothic A1", system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  mark { background: none; color: var(--volt); }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+  .hidden { display: none !important; }
+  .draft { display: inline-block; font-size: 11px; font-weight: 800; color: var(--black); background: #fff; border-radius: 6px; padding: 1px 6px; margin-left: 6px; vertical-align: middle; }
+  .detail { display: block; margin-top: 8px; font-size: 13px; color: var(--volt); border: 1px dashed var(--volt); border-radius: 8px; padding: 6px 10px; }
+  .volt-band .detail { color: var(--black); border-color: var(--black); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 15px 22px; border-radius: 999px; font: 800 15px "Gothic A1", sans-serif; border: 1.5px solid var(--line); background: transparent; color: var(--white); transition: transform .15s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.volt { background: var(--volt); color: var(--black); border-color: var(--volt); }
+
+  .topbar { position: sticky; top: 0; z-index: 30; background: rgba(14,14,14,.86); backdrop-filter: blur(12px); border-bottom: 1px solid var(--faint); }
+  .topbar .container { display: flex; align-items: center; height: 60px; gap: 16px; }
+  .logo { font-family: var(--label); font-size: 22px; letter-spacing: .04em; }
+  .logo span { color: var(--volt); }
+  .topbar .back { font-size: 14px; color: var(--muted); }
+  .topbar .btn { margin-left: auto; padding: 9px 16px; font-size: 13px; }
+
+  .eyebrow, .num { font-family: var(--label); letter-spacing: .14em; font-size: 13px; color: var(--volt); }
+  h1 { font-family: var(--display); font-weight: 400; font-size: clamp(48px, 13vw, 120px); line-height: 1.02; margin: 16px 0 24px; word-break: keep-all; }
+  h2 { font-family: var(--display); font-weight: 400; font-size: clamp(32px, 7.5vw, 56px); line-height: 1.12; margin: 8px 0 18px; word-break: keep-all; }
+  h3 { font-size: 22px; font-weight: 800; margin: 6px 0 10px; }
+
+  .intro { padding: 56px 0 64px; border-bottom: 1px solid var(--line); }
+  .intro .one { font-size: clamp(18px, 4.4vw, 24px); max-width: 760px; word-break: keep-all; margin: 0; }
+
+  /* 챕터 */
+  .chapters { padding: 24px 0 72px; }
+  .chapter { display: grid; gap: 8px; padding: 40px 0; border-bottom: 1px solid var(--line); }
+  .chapter .big { font-family: var(--label); font-size: clamp(52px, 15vw, 84px); overflow-wrap: anywhere; line-height: .9; color: var(--volt); }
+  .chapter p { margin: 0; color: var(--muted); font-size: 17px; max-width: 620px; word-break: keep-all; }
+
+
+  /* 에세이 */
+  .essay { padding: 24px 0 64px; }
+  .essay .blk { display: grid; gap: 10px; padding: 40px 0; border-bottom: 1px solid var(--line); }
+  .essay .blk .idx { font-family: var(--label); color: var(--volt); font-size: 14px; letter-spacing: .12em; }
+  .essay .blk h3 { font-family: var(--display); font-weight: 400; font-size: clamp(26px, 6vw, 38px); line-height: 1.2; margin: 0; word-break: keep-all; }
+  .essay .blk p { margin: 0 0 14px; color: var(--muted); font-size: 17px; max-width: 680px; word-break: keep-all; }
+  .essay .blk p:first-of-type { color: var(--white); }
+  /* 스토리 타임라인 */
+  .essay .blk .pic { margin-top: 18px; border-radius: 20px; overflow: hidden; aspect-ratio: 4 / 3; background: #000; max-width: 520px; }
+  .essay .blk .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .essay .blk .cap { font-size: 12px; color: var(--muted); margin-top: 8px; letter-spacing: .02em; }
+  .gallery { padding: 0 0 80px; }
+  .gal { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 20px; }
+  .gal figure { margin: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 3 / 4; background: #000; }
+  .gal img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; }
+  @media (min-width: 960px) { .gal { grid-template-columns: repeat(3, 1fr); } }
+  .gal figure { position: relative; }
+  .gal figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 14px 12px; font-size: 12px; font-weight: 700; background: linear-gradient(transparent, rgba(0,0,0,.8)); }
+  .story { padding: 0 0 80px; }
+  .tl2 { list-style: none; margin: 0; padding: 0; }
+  .tl2 li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); }
+  .tl2 li:last-child { border-bottom: 1px solid var(--line); }
+  .tl2 .y { font-family: var(--label); color: var(--volt); font-size: 22px; line-height: 1.1; }
+  .tl2 .t { font-weight: 800; font-size: 17px; }
+  .tl2 .d { color: var(--muted); font-size: 15px; word-break: keep-all; }
+  .bg-grid { display: grid; gap: 28px; }
+  .bg-col .lb { font-family: var(--label); color: var(--volt); letter-spacing: .12em; font-size: 13px; }
+  .bg-col h3 { font-size: 18px; margin: 4px 0 10px; }
+  .bg-col ul { list-style: none; margin: 0; padding: 0; }
+  .bg-col li { padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); word-break: keep-all; }
+
+  /* 철학 */
+  .volt-band { background: var(--volt); color: var(--black); padding: 80px 0; }
+  .volt-band .num { color: var(--black); }
+  .volt-band .lead { font-size: 18px; max-width: 760px; margin: 0 0 36px; word-break: keep-all; }
+  .volt-band mark { color: var(--black); background: var(--white); padding: 0 .12em; border-radius: 6px; }
+  .principles { display: grid; gap: 12px; }
+  .pr { background: var(--black); color: var(--white); border-radius: 18px; padding: 26px 24px; }
+  .pr .n { font-family: var(--label); color: var(--volt); font-size: 40px; line-height: 1; }
+  .pr .t { font-size: 20px; font-weight: 800; margin: 12px 0 6px; }
+  .pr .d { color: var(--muted); font-size: 15px; word-break: keep-all; }
+
+  /* 하는 일 */
+  .works { padding: 80px 0; }
+  .grid { display: grid; gap: 12px; align-items: start; }
+  .work { padding: 26px 24px; border-radius: 18px; background: var(--faint); border: 1px solid var(--line); transition: border-color .15s; display: block; }
+  .work .wpic { margin: -26px -24px 18px; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 18px 18px 0 0; }
+  .work .wpic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  a.work:hover { border-color: var(--volt); }
+  .work .lb { font-family: var(--label); letter-spacing: .12em; font-size: 12px; color: var(--volt); }
+  .work p { margin: 0; color: var(--muted); font-size: 15px; word-break: keep-all; }
+  .work .go { margin-top: 12px; font-weight: 800; color: var(--volt); font-size: 14px; }
+
+  /* 타임라인 */
+  .timeline { padding: 0 0 80px; }
+  .tl { list-style: none; margin: 0; padding: 0; }
+  .tl li { display: grid; grid-template-columns: 88px 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); font-size: 17px; word-break: keep-all; }
+  .tl li:last-child { border-bottom: 1px solid var(--line); }
+  .tl .y { font-family: var(--label); color: var(--volt); letter-spacing: .06em; }
+
+  /* 인용 + CTA */
+  .quote { text-align: center; padding: 88px 0; border-top: 1px solid var(--line); }
+  .quote .q { font-family: var(--display); font-size: clamp(30px, 7vw, 54px); line-height: 1.2; margin: 0 0 32px; word-break: keep-all; }
+  .quote .ctas { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--faint); }
+
+  @media (min-width: 720px) {
+    .principles { grid-template-columns: repeat(2, 1fr); }
+    .bg-grid { grid-template-columns: 1fr 1fr; }
+    .grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (min-width: 960px) {
+    .intro { padding: 96px 0 88px; }
+    .essay .blk { grid-template-columns: 1fr 1.6fr; gap: 48px; padding: 56px 0; }
+    .principles { grid-template-columns: repeat(5, 1fr); }
+    .bg-grid { grid-template-columns: repeat(4, 1fr); }
+    .story .container { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; }
+    .timeline .container { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; }
+    .volt-band { padding: 104px 0; }
+    .works { padding: 104px 0; }
+  }
+
+  /* 모바일 가독성 */
+  @media (max-width: 719px) {
+    body { font-size: 16px; line-height: 1.8; }
+    .container { padding: 0 20px; }
+    .essay .blk { padding: 36px 0; gap: 14px; }
+    .essay .blk p { font-size: 17px; line-height: 1.85; margin-bottom: 18px; color: rgba(255,255,255,.82); }
+    .tl2 li { grid-template-columns: 84px 1fr; gap: 12px; }
+    .tl2 .d, .work p, .bg-col li { font-size: 16px; line-height: 1.75; }
+    .essay .blk .cap { font-size: 13px; }
+    .gal figcaption { font-size: 13px; }
+    .btn { min-height: 52px; }
+  }
+
+  /* 인터랙션: 마우스 올리면(모바일은 누르면) 형광 라임 */
+  .svc, .step, .post, .review, .work, .pr, .link, .field figure, .gal figure, .tl2 li, .bg-col li { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease; }
+  .field .im img, .gal img, .step .pic img, .work .wpic img { transition: transform .4s ease; }
+  .glow-on { }
+  @media (hover: hover) {
+    .svc:hover, .step:hover, .post:hover, .review:hover, .work:hover { border-color: var(--volt) !important; transform: translateY(-4px); box-shadow: 0 0 0 1px var(--volt), 0 10px 32px rgba(212,255,58,.22); }
+    .svc:hover .t, .step:hover .t, .post:hover .title, .work:hover h3 { color: var(--volt); }
+    .step:hover .pic img, .work:hover .wpic img, .field figure:hover img, .gal figure:hover img { transform: scale(1.05); }
+    .field figure:hover .im { box-shadow: 0 0 0 2px var(--volt), 0 10px 32px rgba(212,255,58,.22); }
+    .field figure:hover figcaption b { color: var(--volt); }
+    .gal figure:hover { box-shadow: 0 0 0 2px var(--volt); }
+    .pr:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(14,14,14,.35); }
+    .pr:hover .t { color: var(--volt); }
+    .link:not(.primary):hover { background: var(--volt); color: var(--black); border-color: var(--volt); transform: translateY(-2px); }
+    .link:not(.primary):hover .d { color: rgba(14,14,14,.66); }
+    .link:not(.primary):hover .ico { background: var(--black); color: var(--volt); }
+    .link.primary:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(212,255,58,.3); }
+    .tl2 li:hover { background: rgba(212,255,58,.06); box-shadow: inset 3px 0 0 var(--volt); padding-left: 14px; }
+    .tl2 li:hover .t { color: var(--volt); }
+    .bg-col li:hover { color: var(--white); box-shadow: inset 3px 0 0 var(--volt); padding-left: 12px; }
+  }
+  .svc:active, .step:active, .post:active, .review:active, .work:active { border-color: var(--volt) !important; box-shadow: 0 0 0 1px var(--volt), 0 8px 24px rgba(212,255,58,.22); transform: scale(.99); }
+  .link:not(.primary):active { background: var(--volt); color: var(--black); border-color: var(--volt); }
+  .link:not(.primary):active .d { color: rgba(14,14,14,.66); }
+  .field figure:active .im, .gal figure:active { box-shadow: 0 0 0 2px var(--volt); }
+  .tl2 li:active { box-shadow: inset 3px 0 0 var(--volt); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container">
+    <a class="logo" href="../index.html">HOON<span>.</span></a>
+    <a class="back" href="../index.html">← 홈</a>
+    <a class="btn volt dm-link" target="_blank" rel="noopener">문의하기</a>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <div class="container">
+      <div class="eyebrow">ABOUT · 김낙훈</div>
+      <h1 id="title">김낙훈은<br><mark>누구인가?</mark></h1>
+      <p class="one" id="one"></p>
+    </div>
+  </section>
+
+  <section class="essay"><div class="container" id="essay"></div></section>
+
+  <section class="story">
+    <div class="container">
+      <div><div class="num">MY STORY</div><h2>걸어온 길</h2></div>
+      <ul class="tl2" id="story"></ul>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery-sec" hidden>
+    <div class="container">
+      <div class="num">MOMENTS</div><h2>몸으로 증명해 온 시간</h2>
+      <div class="gal" id="gallery"></div>
+    </div>
+  </section>
+
+  <section class="volt-band" id="philosophy">
+    <div class="container">
+      <div class="num">PHILOSOPHY</div>
+      <h2 id="ph-title"></h2>
+      <p class="lead" id="ph-lead"></p>
+      <div class="principles" id="principles"></div>
+    </div>
+  </section>
+
+  <section class="works">
+    <div class="container">
+      <div class="num">WHAT I DO</div>
+      <h2>지금 하고 있는 일</h2>
+      <div class="grid" id="works"></div>
+    </div>
+  </section>
+
+  <section class="works" style="padding-top:0">
+    <div class="container">
+      <div class="num">BACKGROUND</div>
+      <h2>경력 · 자격</h2>
+      <div class="bg-grid" id="bg-grid"></div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="container">
+      <p class="q" id="quote"></p>
+      <div class="ctas">
+        <a class="btn volt dm-link" target="_blank" rel="noopener">DM으로 상담 예약하기 →</a>
+        <a class="btn" href="../index.html#work">하는 일 보기</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container">© <span id="year"></span> 김낙훈 · Sports Conditioning</div></footer>
+
+<script>
+(async () => {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const lines = s => esc(s).replace(/\n/g, '<br>').replace(/\[(.+?)\]/g, '<mark>$1</mark>');
+  const get = u => fetch(u, { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  const [site, a] = await Promise.all([get('../data/site.json'), get('../data/about.json')]);
+  const ig = site.contact?.instagram || 'sos_hoon.coach';
+  const showDraft = !!a.showDrafts;
+  const tag = d => (d && showDraft) ? '<span class="draft">확인 필요</span>' : '';
+  const detail = c => (c.detail && showDraft) ? `<span class="detail">✎ ${esc(c.detail)}</span>` : '';
+
+  document.querySelectorAll('.dm-link').forEach(x => x.href = `https://ig.me/m/${ig}`);
+  $('year').textContent = new Date().getFullYear();
+  if (a.title) $('title').innerHTML = lines(a.title);
+  $('one').textContent = a.oneLine || '';
+
+  $('essay').innerHTML = (a.essay || []).map((e, i) => `
+    <div class="blk"><div><div class="idx">${String(i + 1).padStart(2, '0')}</div><h3>${esc(e.h)}</h3>${e.img ? `<div class="pic"><img src="../${esc(e.img)}" alt="${esc(e.alt || '')}" loading="lazy"></div><div class="cap">${esc(e.alt || '')}</div>` : ''}</div><div>${e.p.map(x => `<p>${esc(x)}</p>`).join('')}</div></div>`).join('');
+  $('story').innerHTML = (a.story || []).map(t => `<li><span class="y">${esc(t.year)}</span><span><div class="t">${esc(t.title)}</div><div class="d">${esc(t.text)}</div></span></li>`).join('');
+  if ((a.gallery || []).length) { $('gallery').innerHTML = a.gallery.map(g => `<figure><img src="../${esc(g.img)}" alt="${esc(g.alt || '')}" loading="lazy"${g.pos ? ` style="object-position:${esc(g.pos)}"` : ''}><figcaption>${esc(g.alt || '')}</figcaption></figure>`).join(''); $('gallery-sec').hidden = false; }
+  const ph = a.philosophy || {};
+  $('ph-title').innerHTML = lines(ph.title || '');
+  $('ph-lead').textContent = ph.lead || '';
+  $('principles').innerHTML = (ph.principles || []).map((p, i) => `
+    <div class="pr"><div class="n">${String(i + 1).padStart(2, '0')}</div><div class="t">${esc(p.t)}</div><div class="d">${esc(p.d)}</div></div>`).join('');
+
+  $('works').innerHTML = (a.works || []).map(w => {
+    const inner = `${w.img ? `<div class="wpic"><img src="../${esc(w.img)}" alt="${esc(w.title)}" loading="lazy"></div>` : ''}<div class="lb">${esc(w.label)}</div><h3>${esc(w.title)}</h3><p>${esc(w.text)}</p>${w.url ? '<div class="go">보러 가기 →</div>' : ''}`;
+    return w.url ? `<a class="work" href="${esc(w.url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="work">${inner}</div>`;
+  }).join('');
+
+  $('bg-grid').innerHTML = (a.lists || []).map(l => `<div class="bg-col"><div class="lb">${esc(l.label)}</div><h3>${esc(l.title)}</h3><ul>${l.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
+  $('quote').innerHTML = lines(a.quote || '');
+})();
+</script>
+</body>
+</html>

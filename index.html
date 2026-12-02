@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>김낙훈 코치</title>
+<meta name="description" content="스포츠 컨디셔닝 서폿 매니저 김낙훈. 통증 회복부터 퍼포먼스까지. 운동 저널, 인스타그램, 코칭·강의 문의, 디지털 명함.">
+<meta property="og:title" content="김낙훈 · 스포츠 컨디셔닝 서폿 매니저">
+<meta property="og:description" content="통증의 도미노를 끊고, 다시 강하게 움직이게.">
+<meta property="og:type" content="profile">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@400;500;700;800&family=Anton&display=swap" rel="stylesheet">
+<style>
+  /* ===== 브랜드 3색: 제트 블랙 · 볼트 라임 · 화이트 (나머지는 투명도로만) ===== */
+  :root {
+    --black: #0e0e0e; --volt: #d4ff3a; --white: #ffffff;
+    --muted: rgba(255,255,255,.74); --faint: rgba(255,255,255,.08); --line: rgba(255,255,255,.14);
+    --ink-muted: rgba(14,14,14,.66); --ink-line: rgba(14,14,14,.16);
+    --display: "Black Han Sans", "Gothic A1", sans-serif;
+    --label: Anton, "Gothic A1", sans-serif;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--black); color: var(--white); font-family: "Gothic A1", system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+  .hidden { display: none !important; }
+  mark { background: none; color: var(--volt); }
+
+  /* 버튼 */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 15px 22px; border-radius: 999px; font: 800 15px "Gothic A1", sans-serif; border: 1.5px solid var(--line); background: transparent; color: var(--white); cursor: pointer; transition: transform .15s, background .15s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.volt { background: var(--volt); color: var(--black); border-color: var(--volt); }
+  .btn.dark { background: var(--black); color: var(--white); border-color: var(--black); }
+  .btn .arr { font-family: var(--label); font-size: 16px; }
+
+  /* 상단 바 */
+  .topbar { position: sticky; top: 0; z-index: 30; background: rgba(14,14,14,.86); backdrop-filter: blur(12px); border-bottom: 1px solid var(--faint); }
+  .topbar .container { display: flex; align-items: center; height: 60px; gap: 24px; }
+  .logo { font-family: var(--label); font-size: 22px; letter-spacing: .04em; }
+  .logo span { color: var(--volt); }
+  .topnav { display: none; gap: 22px; font-size: 14px; color: var(--muted); }
+  .topnav a:hover { color: var(--white); }
+  .topbar .btn { margin-left: auto; padding: 9px 16px; font-size: 13px; }
+
+  /* 히어로 */
+  .hero { padding: 40px 0 32px; }
+  .hero .container { display: grid; gap: 32px; }
+  .eyebrow { font-family: var(--label); letter-spacing: .16em; font-size: 13px; color: var(--volt); }
+  h1 { font-family: var(--display); font-weight: 400; font-size: clamp(38px, 10.5vw, 62px); line-height: 1.08; letter-spacing: -.01em; margin: 14px 0 18px; word-break: keep-all; }
+  .lead { font-size: 16px; color: var(--muted); max-width: 520px; margin: 0 0 26px; word-break: keep-all; }
+  .lead b { color: var(--white); }
+  .hero-ctas { display: flex; gap: 10px; flex-wrap: wrap; }
+  .quick { display: flex; gap: 8px; margin-top: 22px; flex-wrap: wrap; }
+  .quick a { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: var(--faint); font-size: 13px; font-weight: 700; }
+  .quick a:hover { background: var(--line); }
+  .quick svg { width: 16px; height: 16px; }
+
+  .portrait { position: relative; aspect-ratio: 5 / 4; border-radius: 28px; background: var(--volt); overflow: hidden; max-width: 460px; width: 100%; justify-self: center; }
+  .portrait .ph { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px; color: var(--black); }
+  .portrait .ph .big { font-family: var(--label); font-size: clamp(80px, 24vw, 150px); line-height: .85; letter-spacing: -.02em; }
+  .portrait .ph .small { font-weight: 800; font-size: 13px; margin-top: 10px; }
+  .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+  .step .pic { margin: -24px -22px 18px; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius) var(--radius) 0 0; background: #000; }
+  .step .pic img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(.15); }
+  .step .no { z-index: 1; background: var(--black); padding: 4px 8px; border-radius: 999px; top: 12px; right: 12px; }
+  .portrait .badge { position: absolute; top: 18px; left: 18px; background: var(--black); color: var(--volt); font-family: var(--label); letter-spacing: .1em; font-size: 12px; padding: 7px 12px; border-radius: 999px; z-index: 2; }
+
+  /* 신뢰 지표 */
+  .proof { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .proof .container { display: grid; grid-template-columns: 1fr 1fr; }
+  .stat { padding: 22px 12px 22px 0; }
+  .stat:nth-child(2n) { padding-left: 16px; border-left: 1px solid var(--line); }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .stat .big { font-family: var(--label); font-size: 30px; color: var(--volt); line-height: 1; letter-spacing: .01em; }
+  .stat .lb { font-size: 13px; color: var(--muted); margin-top: 8px; word-break: keep-all; }
+
+  /* 섹션 공통 */
+  section.band { padding: 72px 0; }
+  .sec-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+  .sec-head .num { font-family: var(--label); color: var(--volt); font-size: 14px; letter-spacing: .12em; }
+  h2 { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 7vw, 48px); line-height: 1.15; margin: 6px 0 0; word-break: keep-all; }
+  .sec-head .more { font-size: 14px; color: var(--muted); white-space: nowrap; }
+  .sec-head .more:hover { color: var(--volt); }
+
+  /* 서비스 */
+  .services { display: grid; gap: 12px; }
+  .field { display: grid; grid-auto-flow: column; grid-auto-columns: 78%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin-top: 28px; padding-bottom: 6px; scrollbar-width: none; }
+  @media (min-width: 960px) { .field { grid-template-columns: repeat(4, 1fr) !important; } }
+  .field::-webkit-scrollbar { display: none; }
+  .field figure { margin: 0; scroll-snap-align: start; }
+  .field .im { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: #000; }
+  .field img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .field figcaption { padding: 12px 4px 0; }
+  .field figcaption b { display: block; font-size: 15px; }
+  .field figcaption span { color: var(--muted); font-size: 13px; word-break: keep-all; }
+  @media (min-width: 720px) { .field { grid-auto-flow: row; grid-template-columns: repeat(2, 1fr); grid-auto-columns: auto; overflow: visible; } }
+  .svc { position: relative; padding: 26px 24px; border-radius: var(--radius); background: var(--faint); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; transition: border-color .15s, transform .15s; }
+  .svc:hover { border-color: var(--volt); transform: translateY(-3px); }
+  .svc .n { font-family: var(--label); font-size: 44px; color: var(--volt); line-height: 1; }
+  .svc .t { font-size: 20px; font-weight: 800; }
+  .svc .d { color: var(--muted); font-size: 15px; word-break: keep-all; }
+  .svc .go { margin-top: auto; padding-top: 8px; font-weight: 800; font-size: 14px; color: var(--volt); }
+
+  /* 후기 (볼트 밴드) */
+  .volt-band { background: var(--volt); color: var(--black); }
+  .volt-band .num { color: var(--black); }
+  .volt-band .more { color: var(--ink-muted); }
+  .reviews { display: grid; gap: 12px; }
+  .review { background: var(--black); color: var(--white); border-radius: var(--radius); padding: 26px 24px; display: flex; flex-direction: column; gap: 18px; }
+  .review .q { font-family: var(--label); font-size: 56px; line-height: .6; color: var(--volt); height: 22px; }
+  .review p { margin: 0; font-size: 17px; font-weight: 500; word-break: keep-all; }
+  .review .meta { font-size: 13px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .pill { background: var(--volt); color: var(--black); padding: 3px 10px; border-radius: 999px; font-weight: 800; font-size: 12px; }
+
+  /* 저널 */
+  .posts { display: grid; gap: 12px; }
+  .post { display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: var(--radius); background: var(--faint); border: 1px solid var(--line); transition: border-color .15s, transform .15s; min-height: 170px; }
+  .post:hover { border-color: var(--volt); transform: translateY(-3px); }
+  .post img { width: 100%; height: 150px; object-fit: cover; border-radius: 12px; }
+  .post .cat { font-size: 12px; font-weight: 800; color: var(--volt); }
+  .post .title { font-weight: 800; font-size: 17px; line-height: 1.45; word-break: keep-all; }
+  .post .date { margin-top: auto; font-size: 12px; color: var(--muted); }
+
+  /* 소개 + 경력 */
+  .about { display: grid; gap: 32px; }
+  .about .intro { font-size: 18px; word-break: keep-all; }
+  .about .intro p { margin: 0 0 14px; }
+  .about .intro .muted { color: var(--muted); font-size: 15px; }
+  .career { list-style: none; margin: 0; padding: 0; }
+  .career li { display: grid; grid-template-columns: 72px 1fr; gap: 12px; padding: 16px 0; border-top: 1px solid var(--line); word-break: keep-all; }
+  .career li:last-child { border-bottom: 1px solid var(--line); }
+  .career .p { font-family: var(--label); color: var(--volt); font-size: 14px; letter-spacing: .06em; padding-top: 2px; }
+
+
+  /* 소개 요약 */
+  .statement { font-family: var(--display); font-size: clamp(28px, 6.4vw, 46px); line-height: 1.25; margin: 10px 0 0; word-break: keep-all; }
+  .about-body p { color: var(--muted); font-size: 17px; margin: 0 0 22px; word-break: keep-all; }
+
+  /* 스토리 단계 */
+  .steps { display: grid; gap: 12px; counter-reset: s; }
+  .step { position: relative; padding: 24px 22px; border-radius: var(--radius); background: var(--faint); border: 1px solid var(--line); }
+  .step .y { font-family: var(--label); font-size: 30px; color: var(--volt); line-height: 1; }
+  .step .no { position: absolute; top: 22px; right: 20px; font-family: var(--label); color: var(--muted); font-size: 13px; letter-spacing: .1em; }
+  .step .t { font-weight: 800; font-size: 17px; margin: 14px 0 6px; word-break: keep-all; }
+  .step .d { color: var(--muted); font-size: 14px; word-break: keep-all; }
+
+  /* 철학 (라임 밴드) */
+  .principles { display: grid; gap: 12px; }
+  .pr { background: var(--black); color: var(--white); border-radius: var(--radius); padding: 24px 22px; }
+  .pr .n { font-family: var(--label); color: var(--volt); font-size: 36px; line-height: 1; }
+  .pr .t { font-size: 18px; font-weight: 800; margin: 12px 0 6px; word-break: keep-all; }
+  .pr .d { color: var(--muted); font-size: 14px; word-break: keep-all; }
+  .volt-band .lead2 { font-size: 17px; max-width: 720px; margin: -8px 0 30px; color: var(--ink-muted); word-break: keep-all; }
+  .volt-band h2 mark { color: var(--black); background: var(--white); padding: 0 .12em; border-radius: 6px; }
+
+  /* 다크 후기 */
+  .reviews.dark .review { background: var(--faint); border: 1px solid var(--line); }
+
+  /* 책 카드 */
+  .book { display: grid; gap: 6px; padding: 26px 24px; border-radius: var(--radius); background: var(--volt); color: var(--black); margin-bottom: 12px; }
+  .book .lb { font-family: var(--label); letter-spacing: .12em; font-size: 12px; }
+  .book .t { font-family: var(--display); font-size: clamp(24px, 5.5vw, 34px); line-height: 1.2; }
+  .book .d { color: var(--ink-muted); font-weight: 700; font-size: 14px; }
+
+  /* 경력·자격 */
+  .bg-grid { display: grid; gap: 28px; }
+  .bg-col .lb { font-family: var(--label); color: var(--volt); letter-spacing: .12em; font-size: 13px; }
+  .bg-col h3 { font-size: 18px; margin: 4px 0 10px; }
+  .bg-col ul { list-style: none; margin: 0; padding: 0; }
+  .bg-col li { padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); word-break: keep-all; }
+
+  /* 채널 */
+  .links { display: grid; gap: 10px; }
+  .link { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: var(--radius); background: var(--faint); border: 1px solid var(--line); transition: border-color .15s; }
+  .link:hover { border-color: var(--volt); }
+  .link.primary { background: var(--volt); color: var(--black); border-color: var(--volt); }
+  .link.primary .d { color: var(--ink-muted); }
+  .link.primary .ico { background: var(--black); color: var(--volt); }
+  .ico { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--line); flex: none; }
+  .ico svg { width: 22px; height: 22px; }
+  .link .t { font-weight: 800; }
+  .link .d { font-size: 13px; color: var(--muted); }
+  .link .arrow { margin-left: auto; font-family: var(--label); }
+  .support { margin-top: 10px; }
+  .support .link .d em { font-style: normal; color: var(--volt); }
+  .disclose { font-size: 12px; color: var(--muted); margin-top: 10px; }
+  #ig-embeds { display: grid; gap: 12px; margin-top: 12px; }
+
+  /* 마무리 CTA */
+  .closing { text-align: center; padding: 88px 0; border-top: 1px solid var(--line); }
+  .closing h2 { font-size: clamp(34px, 8vw, 60px); margin-bottom: 14px; }
+  .closing p { color: var(--muted); margin: 0 0 28px; }
+
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--faint); }
+  footer .container { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(80px); background: var(--volt); color: var(--black); padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 800; transition: transform .25s, opacity .25s; z-index: 40; opacity: 0; pointer-events: none; }
+  .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+  @media (min-width: 720px) {
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .principles { grid-template-columns: repeat(2, 1fr); }
+    .bg-grid { grid-template-columns: 1fr 1fr; }
+    .services { grid-template-columns: repeat(2, 1fr); }
+    .reviews { grid-template-columns: repeat(2, 1fr); }
+    .posts { grid-template-columns: repeat(2, 1fr); }
+    .links { grid-template-columns: 1fr 1fr; }
+    .proof .container { grid-template-columns: repeat(4, 1fr); }
+    .stat, .stat:nth-child(2n) { padding: 28px 20px; border-left: 1px solid var(--line); border-top: 0; }
+    .stat:first-child { border-left: 0; padding-left: 0; }
+  }
+  @media (min-width: 960px) {
+    .topnav { display: flex; }
+    .hero { padding: 72px 0 64px; }
+    .hero .container { grid-template-columns: 1.7fr 1fr; align-items: center; gap: 48px; }
+    .portrait { justify-self: end; aspect-ratio: 4 / 5; }
+    .steps { grid-template-columns: repeat(5, 1fr); }
+    .principles { grid-template-columns: repeat(5, 1fr); }
+    .bg-grid { grid-template-columns: repeat(4, 1fr); }
+    .services { grid-template-columns: repeat(4, 1fr); }
+    .content-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 12px; align-items: start; }
+    .content-grid .book { margin-bottom: 0; min-height: 100%; }
+    .content-grid .posts { grid-template-columns: repeat(2, 1fr); }
+    .about { grid-template-columns: 1fr 1.2fr; gap: 64px; }
+    section.band { padding: 96px 0; }
+  }
+
+  /* 모바일 가독성 */
+  @media (max-width: 719px) {
+    body { font-size: 16px; line-height: 1.75; }
+    .container { padding: 0 20px; }
+    .lead { font-size: 17px; line-height: 1.75; color: rgba(255,255,255,.82); }
+    .quick a { padding: 11px 15px; font-size: 14px; }
+    .portrait { aspect-ratio: 1 / 1; }
+    .topbar .btn { padding: 11px 18px; font-size: 14px; }
+    .stat .big { font-size: 28px; }
+    .stat .lb { font-size: 14px; line-height: 1.55; }
+    .sec-head .more { font-size: 15px; }
+    .svc .d, .step .d, .pr .d, .about-body p, .bg-col li { font-size: 16px; line-height: 1.75; }
+    .step .t, .svc .t { font-size: 19px; }
+    .pr .t { font-size: 19px; }
+    .field figcaption b { font-size: 16px; }
+    .field figcaption span { font-size: 14px; }
+    .post .title { font-size: 17px; }
+    .post .cat, .post .date { font-size: 13px; }
+    .review p { font-size: 17px; line-height: 1.75; }
+    .review .meta, .link .d, .disclose, footer { font-size: 14px; }
+    .btn { min-height: 52px; }
+  }
+
+  /* 인터랙션: 마우스 올리면(모바일은 누르면) 형광 라임 */
+  .svc, .step, .post, .review, .work, .pr, .link, .field figure, .gal figure, .tl2 li, .bg-col li { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease; }
+  .field .im img, .gal img, .step .pic img, .work .wpic img { transition: transform .4s ease; }
+  .glow-on { }
+  @media (hover: hover) {
+    .svc:hover, .step:hover, .post:hover, .review:hover, .work:hover { border-color: var(--volt) !important; transform: translateY(-4px); box-shadow: 0 0 0 1px var(--volt), 0 10px 32px rgba(212,255,58,.22); }
+    .svc:hover .t, .step:hover .t, .post:hover .title, .work:hover h3 { color: var(--volt); }
+    .step:hover .pic img, .work:hover .wpic img, .field figure:hover img, .gal figure:hover img { transform: scale(1.05); }
+    .field figure:hover .im { box-shadow: 0 0 0 2px var(--volt), 0 10px 32px rgba(212,255,58,.22); }
+    .field figure:hover figcaption b { color: var(--volt); }
+    .gal figure:hover { box-shadow: 0 0 0 2px var(--volt); }
+    .pr:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(14,14,14,.35); }
+    .pr:hover .t { color: var(--volt); }
+    .link:not(.primary):hover { background: var(--volt); color: var(--black); border-color: var(--volt); transform: translateY(-2px); }
+    .link:not(.primary):hover .d { color: rgba(14,14,14,.66); }
+    .link:not(.primary):hover .ico { background: var(--black); color: var(--volt); }
+    .link.primary:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(212,255,58,.3); }
+    .tl2 li:hover { background: rgba(212,255,58,.06); box-shadow: inset 3px 0 0 var(--volt); padding-left: 14px; }
+    .tl2 li:hover .t { color: var(--volt); }
+    .bg-col li:hover { color: var(--white); box-shadow: inset 3px 0 0 var(--volt); padding-left: 12px; }
+  }
+  .svc:active, .step:active, .post:active, .review:active, .work:active { border-color: var(--volt) !important; box-shadow: 0 0 0 1px var(--volt), 0 8px 24px rgba(212,255,58,.22); transform: scale(.99); }
+  .link:not(.primary):active { background: var(--volt); color: var(--black); border-color: var(--volt); }
+  .link:not(.primary):active .d { color: rgba(14,14,14,.66); }
+  .field figure:active .im, .gal figure:active { box-shadow: 0 0 0 2px var(--volt); }
+  .tl2 li:active { box-shadow: inset 3px 0 0 var(--volt); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container">
+    <a class="logo" href="#top">HOON<span>.</span></a>
+    <nav class="topnav">
+      <a href="#about">소개</a><a href="#philosophy">철학</a><a href="#work">하는 일</a><a href="#reviews">후기</a><a href="#journal">콘텐츠</a><a href="about/index.html">전체 이야기</a>
+    </nav>
+    <a class="btn volt dm-link" target="_blank" rel="noopener">문의하기</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container">
+      <div>
+        <div class="eyebrow" id="eyebrow">SPORTS CONDITIONING COACH</div>
+        <h1 id="headline">통증의 도미노를 끊고,<br>다시 <mark>강하게</mark> 움직이게.</h1>
+        <p class="lead" id="tagline"></p>
+        <div class="hero-ctas">
+          <a class="btn volt dm-link" target="_blank" rel="noopener"><span id="cta-label">DM으로 상담 예약하기</span><span class="arr">→</span></a>
+          <a class="btn" href="about/index.html">김낙훈은 누구인가?</a>
+        </div>
+        <div class="quick" id="quick"></div>
+      </div>
+      <div class="portrait" id="portrait">
+        <div class="badge">김낙훈 · COACH</div>
+        <div class="ph"><div class="big">HOON</div><div class="small">프로필 사진을 assets/profile.jpg 로 넣으면 이 자리에 표시됩니다</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="proof"><div class="container" id="stats"></div></div>
+
+  <section class="band" id="about">
+    <div class="container about">
+      <div><div class="num">01 · ABOUT</div><p class="statement" id="statement"></p></div>
+      <div class="about-body"><p id="about-short"></p><a class="btn volt" href="about/index.html">김낙훈의 전체 이야기 <span class="arr">→</span></a></div>
+    </div>
+  </section>
+
+  <section class="band" id="story" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head"><div><div class="num">02 · MY STORY</div><h2>바벨에서 현장까지</h2></div><a class="more" href="about/index.html">자세히 →</a></div>
+      <div class="steps" id="steps"></div>
+    </div>
+  </section>
+
+  <section class="band volt-band" id="philosophy">
+    <div class="container">
+      <div class="sec-head"><div><div class="num">03 · PHILOSOPHY</div><h2 id="ph-title"></h2></div></div>
+      <p class="lead2" id="ph-lead"></p>
+      <div class="principles" id="principles"></div>
+    </div>
+  </section>
+
+  <section class="band" id="work">
+    <div class="container">
+      <div class="sec-head"><div><div class="num">04 · WORK</div><h2>지금 하고 있는 일</h2></div></div>
+      <div class="services" id="service-list"></div>
+      <div class="field" id="field"></div>
+    </div>
+  </section>
+
+  <section class="band" id="reviews" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head"><div><div class="num">05 · REVIEWS</div><h2>먼저 경험한 분들의 이야기</h2></div></div>
+      <div class="reviews dark" id="review-list"></div>
+    </div>
+  </section>
+
+  <section class="band" id="journal" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head"><div><div class="num">06 · CONTENT</div><h2>글로 나누는 생각</h2></div><a class="more" href="https://craz-hoon.tistory.com/" target="_blank" rel="noopener">저널 전체 보기 →</a></div>
+      <div class="content-grid">
+        <div class="book"><div class="lb">E-BOOK</div><div class="t">《통증의 도미노를<br>끊어라》</div><div class="d">시즌1 운동사슬 · 시즌2 구조적 상호의존</div></div>
+        <div class="posts" id="post-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="background" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head"><div><div class="num">07 · BACKGROUND</div><h2>경력 · 자격</h2></div></div>
+      <div class="bg-grid" id="bg-grid"></div>
+    </div>
+  </section>
+
+  <section class="band" id="links" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head"><div><div class="num">08 · CHANNELS</div><h2>채널 & 링크</h2></div></div>
+      <div class="links" id="link-list"></div>
+      <div class="links support" id="support-list"></div>
+      <p class="disclose hidden" id="disclose">이 페이지의 일부 링크는 제휴 링크로, 구매 시 일정액의 수수료를 받을 수 있습니다.</p>
+      <div id="ig-embeds"></div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="container">
+      <div class="num" style="font-family:var(--label);color:var(--volt);letter-spacing:.12em;font-size:14px;margin-bottom:10px">09 · CONTACT</div>
+      <h2 id="closing-title">몸이 보내는 신호,<br>혼자 해석하지 마세요.</h2>
+      <p id="closing-text">움직임 평가로 원인부터 같이 찾습니다.</p>
+      <div class="hero-ctas" style="justify-content:center">
+        <a class="btn volt dm-link" target="_blank" rel="noopener"><span class="cta-copy">DM으로 상담 예약하기</span><span class="arr">→</span></a>
+        <button class="btn" id="save-contact">연락처 저장</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="container"><span>© <span id="year"></span> 김낙훈 · Sports Conditioning</span><span><a href="card/index.html">디지털 명함</a> · <span id="foot-ig"></span></span></div></footer>
+
+<script src="assets/contact.js"></script>
+<script>
+const ICONS = {
+  instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+  blog: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>',
+  link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>'
+};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lines = s => esc(s).replace(/\n/g, '<br>').replace(/\[(.+?)\]/g, '<mark>$1</mark>');
+const getJSON = url => fetch(url, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+
+function parseCSV(text) {
+  const rows = []; let row = [], cur = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"' && text[i+1] === '"') { cur += '"'; i++; } else if (c === '"') q = false; else cur += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(cur); cur = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && text[i+1] === '\n') i++; row.push(cur); rows.push(row); row = []; cur = ''; }
+    else cur += c;
+  }
+  if (cur || row.length) { row.push(cur); rows.push(row); }
+  const [head, ...body] = rows.filter(r => r.some(v => v.trim()));
+  const keys = (head || []).map(h => h.trim().toLowerCase());
+  return body.map(r => Object.fromEntries(keys.map((k, i) => [k, (r[i] || '').trim()])));
+}
+
+async function init() {
+  const [site, about] = await Promise.all([getJSON('data/site.json').then(x => x || {}), getJSON('data/about.json').then(x => x || {})]);
+  const ig = site.contact?.instagram || 'sos_hoon.coach';
+  const igUrl = h => `https://instagram.com/${h}`;
+  const dmUrl = `https://ig.me/m/${ig}`;
+  const pageUrl = Contact.pageUrl(site, location.origin + location.pathname);
+  const name = site.name || '김낙훈';
+
+  document.title = `${name} 코치`;
+  document.querySelectorAll('.dm-link').forEach(a => a.href = dmUrl);
+  if (site.headline) $('headline').innerHTML = lines(site.headline);
+  $('tagline').textContent = site.tagline || '';
+  if (site.eyebrow) $('eyebrow').textContent = site.eyebrow;
+  if (site.ctaLabel) { $('cta-label').textContent = site.ctaLabel; document.querySelectorAll('.cta-copy').forEach(e => e.textContent = site.ctaLabel); }
+  $('statement').innerHTML = lines(about.statement || '');
+  $('about-short').textContent = about.aboutShort || '';
+  $('steps').innerHTML = (about.story || []).map(st => `<div class="step">${st.img ? `<div class="pic"><img src="${esc(st.img)}" alt="${esc(st.alt || st.title)}" loading="lazy"></div>` : ''}<div class="no">${esc(st.no)}</div><div class="y">${esc(st.year)}</div><div class="t">${esc(st.title)}</div><div class="d">${esc(st.text)}</div></div>`).join('');
+  const ph = about.philosophy || {};
+  $('ph-title').innerHTML = lines(ph.title || '');
+  $('ph-lead').textContent = ph.lead || '';
+  $('principles').innerHTML = (ph.principles || []).map((x, i) => `<div class="pr"><div class="n">${String(i + 1).padStart(2, '0')}</div><div class="t">${esc(x.t)}</div><div class="d">${esc(x.d)}</div></div>`).join('');
+  $('bg-grid').innerHTML = (about.lists || []).map(l => `<div class="bg-col"><div class="lb">${esc(l.label)}</div><h3>${esc(l.title)}</h3><ul>${l.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
+  $('foot-ig').textContent = '@' + ig;
+  $('year').textContent = new Date().getFullYear();
+  if (site.closing) { $('closing-title').innerHTML = lines(site.closing.title); $('closing-text').textContent = site.closing.text || ''; }
+
+  if (site.photo) {
+    const img = new Image(); img.alt = name;
+    img.onload = () => { $('portrait').querySelector('.ph').remove(); $('portrait').appendChild(img); };
+    img.src = site.photo;
+  }
+
+  // 히어로 아래 빠른 링크 (인스타 프로필에서 들어온 사람용)
+  $('quick').innerHTML = (site.links || []).map(l => {
+    const url = l.type === 'instagram' ? igUrl(l.handle) : l.url;
+    const label = l.type === 'instagram' ? '@' + l.handle : '운동 저널';
+    return `<a href="${esc(url)}" target="_blank" rel="noopener">${ICONS[l.type] || ICONS.link}${esc(label)}</a>`;
+  }).join('');
+
+  // 신뢰 지표
+  $('stats').innerHTML = (site.stats || []).map(s => `<div class="stat"><div class="big">${esc(s.big)}</div><div class="lb">${esc(s.label)}</div></div>`).join('');
+
+  // 서비스
+  $('field').innerHTML = (site.field || []).map(f => `<figure><div class="im"><img src="${esc(f.img)}" alt="${esc(f.t)}" loading="lazy"></div><figcaption><b>${esc(f.t)}</b><span>${esc(f.d)}</span></figcaption></figure>`).join('');
+  $('service-list').innerHTML = (site.services || []).map((s, i) => `
+    <a class="svc" href="${dmUrl}" target="_blank" rel="noopener">
+      <div class="n">${String(i + 1).padStart(2, '0')}</div><div class="t">${esc(s.title)}</div><div class="d">${esc(s.desc)}</div><div class="go">문의하기 →</div>
+    </a>`).join('');
+
+  // 후기: 구글 시트(웹에 게시한 CSV) 우선, 없으면 data/reviews.json
+  let reviews = null;
+  if (site.reviews?.sheetCsvUrl) reviews = await fetch(site.reviews.sheetCsvUrl).then(r => r.ok ? r.text() : '').then(parseCSV).catch(() => null);
+  if (!reviews || !reviews.length) reviews = await getJSON('data/reviews.json') || [];
+  $('review-list').innerHTML = reviews.map(r => `
+    <div class="review"><div class="q">“</div><p>${esc(r.text)}</p>
+      <div class="meta">${r.tag ? `<span class="pill">${esc(r.tag)}</span>` : ''}<span>${esc(r.name)}</span>${r.source ? `<span>· ${esc(r.source)}</span>` : ''}${r.date ? `<span>· ${esc(r.date)}</span>` : ''}</div>
+    </div>`).join('');
+  if (!reviews.length) $('reviews').classList.add('hidden');
+
+  // 운동 저널
+  const feed = await getJSON('data/posts.json');
+  const posts = (feed?.posts || []).slice(0, 4);
+  $('post-list').innerHTML = posts.length ? posts.map(p => `
+    <a class="post" href="${esc(p.url)}" target="_blank" rel="noopener">
+      ${p.thumb ? `<img src="${esc(p.thumb)}" alt="" loading="lazy">` : ''}
+      <div class="cat">${esc((p.category || '').split('/').pop())}</div><div class="title">${esc(p.title)}</div><div class="date">${esc(p.date)}</div>
+    </a>`).join('') : '<div class="post"><span class="date">저널 글을 불러오는 중입니다.</span></div>';
+
+  // 채널
+  $('link-list').innerHTML = (site.links || []).map(l => {
+    const url = l.type === 'instagram' ? igUrl(l.handle) : l.url;
+    const title = l.type === 'instagram' ? `@${l.handle}` : l.label;
+    const desc = l.type === 'instagram' ? `${l.label} · ${l.desc || ''}` : (l.desc || '');
+    return `<a class="link${l.primary ? ' primary' : ''}" href="${esc(url)}" target="_blank" rel="noopener">
+      <span class="ico">${ICONS[l.type] || ICONS.link}</span><span><div class="t">${esc(title)}</div><div class="d">${esc(desc)}</div></span><span class="arrow">↗</span></a>`;
+  }).join('');
+  const sup = (site.support?.items || []).filter(i => i.url);
+  $('support-list').innerHTML = sup.map(i => `<a class="link" href="${esc(i.url)}" target="_blank" rel="noopener${i.affiliate ? ' sponsored' : ''}">
+      <span class="ico">${ICONS.link}</span><span><div class="t">${esc(i.label)}</div><div class="d">${esc(i.desc || '')}${i.affiliate ? ' <em>· 제휴</em>' : ''}</div></span><span class="arrow">↗</span></a>`).join('');
+  if (!sup.length) $('support-list').classList.add('hidden');
+  if (sup.some(i => i.affiliate)) $('disclose').classList.remove('hidden');
+  if ((site.instagramEmbeds || []).length) {
+    $('ig-embeds').innerHTML = site.instagramEmbeds.map(u => `<blockquote class="instagram-media" data-instgrm-permalink="${esc(u)}" data-instgrm-version="14" style="margin:0;max-width:100%"></blockquote>`).join('');
+    const s = document.createElement('script'); s.async = true; s.src = 'https://www.instagram.com/embed.js'; document.body.appendChild(s);
+  }
+
+  $('save-contact').onclick = () => Contact.saveVcf(site, pageUrl);
+}
+
+init();
+</script>
+</body>
+</html>
