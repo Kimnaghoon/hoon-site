@@ -35,5 +35,39 @@ for (const [, block] of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
   if (posts.length >= limit) break;
 }
 
-await writeFile('data/posts.json', JSON.stringify({ updated: new Date().toISOString().slice(0, 10), posts }, null, 2) + '\n');
-console.log(`운동 글 ${posts.length}개 저장`);
+// 인기글: 블로그 첫 화면의 '인기글' 목록에서 글 주소를 모으고, 글마다 제목·날짜·카테고리를 확인합니다.
+// 실패해도 최신글은 그대로 저장합니다.
+const popular = [];
+try {
+  const base = new URL(rss).origin;
+  const UA = { headers: { 'User-Agent': 'Mozilla/5.0 (personal-site reader)' } };
+  const home = await (await fetch(base + '/', UA)).text();
+  const i = home.indexOf('인기글');
+  if (i >= 0) {
+    let chunk = home.slice(i, i + 15000);
+    const end = chunk.slice(10).search(/최근글|최근댓글|최근 댓글|공지사항/);
+    if (end > 0) chunk = chunk.slice(0, end + 10);
+    const hrefs = [...new Set([...chunk.matchAll(/href=["']([^"']+)["']/g)].map(m => m[1])
+      .map(h => h.startsWith('http') ? h : base + (h.startsWith('/') ? '' : '/') + h)
+      .filter(h => h.startsWith(base) && /\/(entry\/|\d+(?:[?#]|$))/.test(h)))].slice(0, 8);
+    const meta = (html, p) => decode((html.match(new RegExp(`<meta[^>]+property=["']${p}["'][^>]+content=["']([^"']*)["']`)) || [])[1] || '');
+    for (const url of hrefs) {
+      const html = await (await fetch(url, UA)).text();
+      const title = meta(html, 'og:title');
+      const cat = decode((html.match(/"categoryLabel"\s*:\s*"([^"]*)"/) || [])[1] || '').replace(/\\\//g, '/');
+      if (cat && excludeCategories.length && startsWithAny([cat], excludeCategories)) continue;
+      const pub = meta(html, 'article:published_time');
+      popular.push({
+        title: title || url,
+        category: cat,
+        date: pub.slice(0, 10),
+        url: url.split('?')[0].split('#')[0],
+        thumb: meta(html, 'og:image'),
+      });
+      if (popular.length >= 4) break;
+    }
+  }
+} catch (e) { console.log('인기글 수집 실패:', e.message); }
+
+await writeFile('data/posts.json', JSON.stringify({ updated: new Date().toISOString().slice(0, 10), posts, popular }, null, 2) + '\n');
+console.log(`운동 글 ${posts.length}개, 인기글 ${popular.length}개 저장`);

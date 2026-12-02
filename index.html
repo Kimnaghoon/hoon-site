@@ -133,6 +133,10 @@
 
   /* 저널 */
   .posts { display: grid; gap: 12px; }
+  .tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--faint); border: 1px solid var(--line); margin-bottom: 16px; }
+  .tab { font: 800 14px "Gothic A1", sans-serif; color: var(--muted); background: none; border: 0; padding: 9px 18px; border-radius: 999px; cursor: pointer; min-height: 40px; }
+  .tab.on { background: var(--volt); color: var(--black); }
+  @media (hover: hover) { .tab:not(.on):hover { color: var(--volt); } }
   .post { display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: var(--radius); background: var(--faint); border: 1px solid var(--line); transition: border-color .15s, transform .15s; min-height: 170px; }
   .post:hover { border-color: var(--volt); transform: translateY(-3px); }
   .post img { width: 100%; height: 150px; object-fit: cover; border-radius: 12px; }
@@ -369,6 +373,7 @@
   <section class="band" id="journal" style="padding-top:0">
     <div class="container">
       <div class="sec-head"><div><div class="num">06 · CONTENT</div><h2>글로 나누는 생각</h2></div><a class="more" href="https://craz-hoon.tistory.com/" target="_blank" rel="noopener">저널 전체 보기 →</a></div>
+      <div class="tabs" id="post-tabs" hidden><button class="tab on" data-k="posts">최신글</button><button class="tab" data-k="popular">인기글</button></div>
       <div class="content-grid">
         <div class="posts" id="post-list"></div>
       </div>
@@ -503,12 +508,17 @@ async function init() {
 
   // 운동 저널
   const feed = await getJSON('data/posts.json');
-  const posts = (feed?.posts || []).slice(0, 4);
-  $('post-list').innerHTML = posts.length ? posts.map(p => `
+  const lists = { posts: (feed?.posts || []).slice(0, 4), popular: (feed?.popular || []).slice(0, 4) };
+  const renderPosts = k => { const posts = lists[k]; $('post-list').innerHTML = posts.length ? posts.map(p => `
     <a class="post" href="${esc(p.url)}" target="_blank" rel="noopener">
       ${p.thumb ? `<img src="${esc(p.thumb)}" alt="" loading="lazy">` : ''}
       <div class="cat">${esc((p.category || '').split('/').pop())}</div><div class="title">${esc(p.title)}</div><div class="date">${esc(p.date)}</div>
-    </a>`).join('') : '<div class="post"><span class="date">저널 글을 불러오는 중입니다.</span></div>';
+    </a>`).join('') : '<div class="post"><span class="date">저널 글을 불러오는 중입니다.</span></div>'; };
+  renderPosts('posts');
+  if (lists.popular.length) {
+    $('post-tabs').hidden = false;
+    $('post-tabs').querySelectorAll('.tab').forEach(b => b.onclick = () => { $('post-tabs').querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === b)); renderPosts(b.dataset.k); });
+  }
 
   // 채널
   $('link-list').innerHTML = (site.links || []).map(l => {

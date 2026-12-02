@@ -2,7 +2,8 @@ name: 운동 저널 자동 갱신
 
 on:
   schedule:
-    - cron: '0 0 * * *'   # 매일 오전 9시(한국시간)
+    - cron: '0 15 * * *'  # 매일 00:00 (한국시간)
+    - cron: '0 3 * * *'   # 매일 12:00 (한국시간)
   workflow_dispatch:       # Actions 탭에서 수동 실행 가능
 
 permissions:
@@ -19,7 +20,7 @@ jobs:
       - run: node scripts/fetch-posts.mjs
       - name: 변경 사항 커밋
         run: |
-          git config user.name "journal-bot"
-          git config user.email "journal-bot@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           git add data/posts.json
           git diff --cached --quiet || (git commit -m "운동 저널 갱신" && git push)
