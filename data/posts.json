@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "posts": [
+    {
+      "title": "1 MET = 3.5는 한 사람 기준이었다? 769명 실측은 2.6",
+      "category": "트레이너를 위한 공부",
+      "date": "2026-12-04",
+      "url": "https://craz-hoon.tistory.com/entry/1-MET-35%EB%8A%94-%ED%95%9C-%EC%82%AC%EB%9E%8C-%EA%B8%B0%EC%A4%80%EC%9D%B4%EC%97%88%EB%8B%A4-769%EB%AA%85-%EC%8B%A4%EC%B8%A1%EC%9D%80-26",
+      "thumb": ""
+    },
     {
       "title": "HOON Blog 소개",
       "category": "",
@@ -34,13 +41,6 @@
       "category": "통증의 도미노를 끊어라",
       "date": "2026-12-03",
       "url": "https://craz-hoon.tistory.com/entry/%EB%8B%A4%EC%B9%9C-%EA%B3%B3%EC%9D%80-%EB%82%98%EC%95%98%EB%8A%94%EB%8D%B0-%EC%99%9C-%EC%95%84%ED%94%8C%EA%B9%8C-%EC%A4%91%EC%B6%94-%EA%B0%90%EC%9E%91-4%EA%B0%80%EC%A7%80-%EC%8B%A0%ED%98%B8",
-      "thumb": ""
-    },
-    {
-      "title": "걷기는 '힘', 계단은 '크기'? 허리 아픈 노인 250명 1년 추적",
-      "category": "운동,영양,휴식 정보/운동 정보",
-      "date": "2026-12-02",
-      "url": "https://craz-hoon.tistory.com/entry/%EA%B1%B7%EA%B8%B0%EB%8A%94-%ED%9E%98-%EA%B3%84%EB%8B%A8%EC%9D%80-%ED%81%AC%EA%B8%B0-%ED%97%88%EB%A6%AC-%EC%95%84%ED%94%88-%EB%85%B8%EC%9D%B8-250%EB%AA%85-1%EB%85%84-%EC%B6%94%EC%A0%81",
       "thumb": ""
     }
   ],
