@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "posts": [
+    {
+      "title": "하루 1만 보는 근거가 없다? 57개 연구가 말하는 '7천 보'",
+      "category": "운동,영양,휴식 정보/운동 정보",
+      "date": "2026-12-05",
+      "url": "https://craz-hoon.tistory.com/entry/%ED%95%98%EB%A3%A8-1%EB%A7%8C-%EB%B3%B4%EB%8A%94-%EA%B7%BC%EA%B1%B0%EA%B0%80-%EC%97%86%EB%8B%A4-57%EA%B0%9C-%EC%97%B0%EA%B5%AC%EA%B0%80-%EB%A7%90%ED%95%98%EB%8A%94-7%EC%B2%9C-%EB%B3%B4",
+      "thumb": ""
+    },
     {
       "title": "1 MET = 3.5는 한 사람 기준이었다? 769명 실측은 2.6",
       "category": "트레이너를 위한 공부",
@@ -35,13 +42,6 @@
       "date": "2026-12-03",
       "url": "https://craz-hoon.tistory.com/pages/privacy",
       "thumb": ""
-    },
-    {
-      "title": "다친 곳은 나았는데 왜 아플까? '중추 감작' 4가지 신호",
-      "category": "통증의 도미노를 끊어라",
-      "date": "2026-12-03",
-      "url": "https://craz-hoon.tistory.com/entry/%EB%8B%A4%EC%B9%9C-%EA%B3%B3%EC%9D%80-%EB%82%98%EC%95%98%EB%8A%94%EB%8D%B0-%EC%99%9C-%EC%95%84%ED%94%8C%EA%B9%8C-%EC%A4%91%EC%B6%94-%EA%B0%90%EC%9E%91-4%EA%B0%80%EC%A7%80-%EC%8B%A0%ED%98%B8",
-      "thumb": ""
     }
   ],
   "popular": [
@@ -60,18 +60,18 @@
       "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbDZ71A%2FdJMcacr5RJ4%2FAAAAAAAAAAAAAAAAAAAAAPgwK8Y5ipoyxAIfqXFsSzSlC37gmMCUpZcLE2jc3qeq%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DteiudyA2jqMiI3no4k0nB2BbzR8%253D"
     },
     {
+      "title": "해부학·생리학 처음 공부, 어디서부터? 11개 계통 순서 정리",
+      "category": "트레이너를 위한 공부",
+      "date": "2024-06-29",
+      "url": "https://craz-hoon.tistory.com/entry/%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B8%B0%EC%B4%88-%ED%95%B4%EB%B6%80%ED%95%99-%EB%B0%8F-%EC%83%9D%EB%A6%AC%ED%95%99-%EC%8B%9C%EB%A6%AC%EC%A6%88",
+      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FAMKMM%2FbtsIicJYfso%2FAAAAAAAAAAAAAAAAAAAAADf9ZLRdDldq2nKKEiAizfgaDqb6mebnTemPGWVbeuJf%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DYTGwuH0y1NaBNGzSMR2DzRMpf94%253D"
+    },
+    {
       "title": "레그 익스텐션은 십자인대에 위험하다? 무작위 연구 10편의 답",
       "category": "통증의 도미노를 끊어라",
       "date": "2026-11-30",
       "url": "https://craz-hoon.tistory.com/entry/%EB%A0%88%EA%B7%B8-%EC%9D%B5%EC%8A%A4%ED%85%90%EC%85%98%EC%9D%80-%EC%8B%AD%EC%9E%90%EC%9D%B8%EB%8C%80%EC%97%90-%EC%9C%84%ED%97%98%ED%95%98%EB%8B%A4-%EB%AC%B4%EC%9E%91%EC%9C%84-%EC%97%B0%EA%B5%AC-10%ED%8E%B8%EC%9D%98-%EB%8B%B5",
       "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbxMlJz%2FdJMcaaHNFVb%2FAAAAAAAAAAAAAAAAAAAAAC6N2Pk40Ca2dJkDggUTK2c5mP-C6xho8gZnrpykjBxm%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DvWo%252FuJCvprtaDSFelYvsFNix6OQ%253D"
-    },
-    {
-      "title": "팔보다 배가 먼저 움직인다? 복횡근 '예측 수축' 30년 논쟁 2편",
-      "category": "통증의 도미노를 끊어라",
-      "date": "2026-11-29",
-      "url": "https://craz-hoon.tistory.com/entry/%ED%8C%94%EB%B3%B4%EB%8B%A4-%EB%B0%B0%EA%B0%80-%EB%A8%BC%EC%A0%80-%EC%9B%80%EC%A7%81%EC%9D%B8%EB%8B%A4-%EB%B3%B5%ED%9A%A1%EA%B7%BC-%EC%98%88%EC%B8%A1-%EC%88%98%EC%B6%95-30%EB%85%84-%EB%85%BC%EC%9F%81-2%ED%8E%B8",
-      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FZDbpb%2FdJMcaagGFDc%2FAAAAAAAAAAAAAAAAAAAAAHYhptJIiTQmFriPuok6DBAyGvIsDVwH9AVYnKp5dreE%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DdgU1z3rsdEalLyFZSxYiRul2vEc%253D"
     }
   ]
 }
