@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "posts": [
+    {
+      "title": "단백질은 한 번에 30g만 흡수된다? 100g 먹인 실험의 답",
+      "category": "운동,영양,휴식 정보/영양 정보",
+      "date": "2026-12-09",
+      "url": "https://craz-hoon.tistory.com/entry/%EB%8B%A8%EB%B0%B1%EC%A7%88%EC%9D%80-%ED%95%9C-%EB%B2%88%EC%97%90-30g%EB%A7%8C-%ED%9D%A1%EC%88%98%EB%90%9C%EB%8B%A4-100g-%EB%A8%B9%EC%9D%B8-%EC%8B%A4%ED%97%98%EC%9D%98-%EB%8B%B5",
+      "thumb": ""
+    },
     {
       "title": "운동 자각도는 왜 6부터 시작할까? 보그 척도의 숨은 숫자 10",
       "category": "트레이너를 위한 공부",
@@ -35,13 +42,6 @@
       "date": "2026-12-04",
       "url": "https://craz-hoon.tistory.com/entry/1-MET-35%EB%8A%94-%ED%95%9C-%EC%82%AC%EB%9E%8C-%EA%B8%B0%EC%A4%80%EC%9D%B4%EC%97%88%EB%8B%A4-769%EB%AA%85-%EC%8B%A4%EC%B8%A1%EC%9D%80-26",
       "thumb": ""
-    },
-    {
-      "title": "HOON Blog 소개",
-      "category": "",
-      "date": "2026-12-03",
-      "url": "https://craz-hoon.tistory.com/pages/about",
-      "thumb": ""
     }
   ],
   "popular": [
@@ -67,11 +67,11 @@
       "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FAMKMM%2FbtsIicJYfso%2FAAAAAAAAAAAAAAAAAAAAADf9ZLRdDldq2nKKEiAizfgaDqb6mebnTemPGWVbeuJf%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DYTGwuH0y1NaBNGzSMR2DzRMpf94%253D"
     },
     {
-      "title": "레그 익스텐션은 십자인대에 위험하다? 무작위 연구 10편의 답",
-      "category": "통증의 도미노를 끊어라",
-      "date": "2026-11-30",
-      "url": "https://craz-hoon.tistory.com/entry/%EB%A0%88%EA%B7%B8-%EC%9D%B5%EC%8A%A4%ED%85%90%EC%85%98%EC%9D%80-%EC%8B%AD%EC%9E%90%EC%9D%B8%EB%8C%80%EC%97%90-%EC%9C%84%ED%97%98%ED%95%98%EB%8B%A4-%EB%AC%B4%EC%9E%91%EC%9C%84-%EC%97%B0%EA%B5%AC-10%ED%8E%B8%EC%9D%98-%EB%8B%B5",
-      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbxMlJz%2FdJMcaaHNFVb%2FAAAAAAAAAAAAAAAAAAAAAC6N2Pk40Ca2dJkDggUTK2c5mP-C6xho8gZnrpykjBxm%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DvWo%252FuJCvprtaDSFelYvsFNix6OQ%253D"
+      "title": "다이어트 중 단백질, 체중 1kg당 얼마? ISSN 2026이 정한 숫자 3개",
+      "category": "운동,영양,휴식 정보/영양 정보",
+      "date": "2026-11-25",
+      "url": "https://craz-hoon.tistory.com/entry/%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8-%EC%A4%91-%EB%8B%A8%EB%B0%B1%EC%A7%88-%EC%B2%B4%EC%A4%91-1kg%EB%8B%B9-%EC%96%BC%EB%A7%88-ISSN-2026%EC%9D%B4-%EC%A0%95%ED%95%9C-%EC%88%AB%EC%9E%90-3%EA%B0%9C",
+      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbkeS7c%2FdJMcafI5ySm%2FAAAAAAAAAAAAAAAAAAAAAFN5wdqru-Nc5KXVQEyzKHQyKlRd_1mFygInCv2K2orr%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D5of4t%252Fa8HiKgh0Tuad%252FznJY4ooo%253D"
     }
   ]
 }
