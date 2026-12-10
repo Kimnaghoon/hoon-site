@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "posts": [
+    {
+      "title": "아플까 봐 안 움직이면 더 아프다? '공포-회피 모델' 정리",
+      "category": "통증의 도미노를 끊어라",
+      "date": "2026-12-10",
+      "url": "https://craz-hoon.tistory.com/entry/%EC%95%84%ED%94%8C%EA%B9%8C-%EB%B4%90-%EC%95%88-%EC%9B%80%EC%A7%81%EC%9D%B4%EB%A9%B4-%EB%8D%94-%EC%95%84%ED%94%84%EB%8B%A4-%EA%B3%B5%ED%8F%AC-%ED%9A%8C%ED%94%BC-%EB%AA%A8%EB%8D%B8-%EC%A0%95%EB%A6%AC",
+      "thumb": ""
+    },
     {
       "title": "단백질은 한 번에 30g만 흡수된다? 100g 먹인 실험의 답",
       "category": "운동,영양,휴식 정보/영양 정보",
@@ -34,13 +41,6 @@
       "category": "운동,영양,휴식 정보/운동 정보",
       "date": "2026-12-05",
       "url": "https://craz-hoon.tistory.com/entry/%ED%95%98%EB%A3%A8-1%EB%A7%8C-%EB%B3%B4%EB%8A%94-%EA%B7%BC%EA%B1%B0%EA%B0%80-%EC%97%86%EB%8B%A4-57%EA%B0%9C-%EC%97%B0%EA%B5%AC%EA%B0%80-%EB%A7%90%ED%95%98%EB%8A%94-7%EC%B2%9C-%EB%B3%B4",
-      "thumb": ""
-    },
-    {
-      "title": "1 MET = 3.5는 한 사람 기준이었다? 769명 실측은 2.6",
-      "category": "트레이너를 위한 공부",
-      "date": "2026-12-04",
-      "url": "https://craz-hoon.tistory.com/entry/1-MET-35%EB%8A%94-%ED%95%9C-%EC%82%AC%EB%9E%8C-%EA%B8%B0%EC%A4%80%EC%9D%B4%EC%97%88%EB%8B%A4-769%EB%AA%85-%EC%8B%A4%EC%B8%A1%EC%9D%80-26",
       "thumb": ""
     }
   ],
