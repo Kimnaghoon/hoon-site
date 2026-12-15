@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "posts": [
+    {
+      "title": "[논문 리뷰] 체중은 그대로인데 몸이 바뀐다? 근력운동 '리컴포지션' 연구 정리",
+      "category": "트레이너를 위한 공부",
+      "date": "2026-12-15",
+      "url": "https://craz-hoon.tistory.com/entry/%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0-%EC%B2%B4%EC%A4%91%EC%9D%80-%EA%B7%B8%EB%8C%80%EB%A1%9C%EC%9D%B8%EB%8D%B0-%EB%AA%B8%EC%9D%B4-%EB%B0%94%EB%80%90%EB%8B%A4-%EA%B7%BC%EB%A0%A5%EC%9A%B4%EB%8F%99-%EB%A6%AC%EC%BB%B4%ED%8F%AC%EC%A7%80%EC%85%98-%EC%97%B0%EA%B5%AC-%EC%A0%95%EB%A6%AC",
+      "thumb": ""
+    },
     {
       "title": "다이어트 시작하자 무릎이 아프다? 체중&middot;계단&middot;스쿼트 통증의 도미노",
       "category": "통증의 도미노를 끊어라",
@@ -35,13 +42,6 @@
       "date": "2026-12-10",
       "url": "https://craz-hoon.tistory.com/entry/%EC%95%84%ED%94%8C%EA%B9%8C-%EB%B4%90-%EC%95%88-%EC%9B%80%EC%A7%81%EC%9D%B4%EB%A9%B4-%EB%8D%94-%EC%95%84%ED%94%84%EB%8B%A4-%EA%B3%B5%ED%8F%AC-%ED%9A%8C%ED%94%BC-%EB%AA%A8%EB%8D%B8-%EC%A0%95%EB%A6%AC",
       "thumb": ""
-    },
-    {
-      "title": "단백질은 한 번에 30g만 흡수된다? 100g 먹인 실험의 답",
-      "category": "운동,영양,휴식 정보/영양 정보",
-      "date": "2026-12-09",
-      "url": "https://craz-hoon.tistory.com/entry/%EB%8B%A8%EB%B0%B1%EC%A7%88%EC%9D%80-%ED%95%9C-%EB%B2%88%EC%97%90-30g%EB%A7%8C-%ED%9D%A1%EC%88%98%EB%90%9C%EB%8B%A4-100g-%EB%A8%B9%EC%9D%B8-%EC%8B%A4%ED%97%98%EC%9D%98-%EB%8B%B5",
-      "thumb": ""
     }
   ],
   "popular": [
@@ -53,6 +53,13 @@
       "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FdXf46u%2FdJMcafHRkuO%2FAAAAAAAAAAAAAAAAAAAAAL3IJtdvemtt71LGHppHqyq209x1Soo6oEfuXZbLHcrG%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dbc%252FyGksWMxXmicACf9uLSj2aaQ8%253D"
     },
     {
+      "title": "탑세트·백오프 세트란? 무게·횟수 정하는 법 (1RM 100kg 예시)",
+      "category": "운동,영양,휴식 정보/운동 정보",
+      "date": "2023-07-31",
+      "url": "https://craz-hoon.tistory.com/entry/%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EA%B7%BC%EC%9C%A1-%EB%B0%9C%EB%8B%AC%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%9B%8C%EB%B0%8D%EC%97%85-%ED%94%BC%EB%8D%94-%ED%83%91-%EB%B0%B1%EC%98%A4%ED%94%84-%EC%84%B8%ED%8A%B8-%EC%A0%84%EB%9E%B5",
+      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FespeYW%2Fbtsonw1YZOG%2FAAAAAAAAAAAAAAAAAAAAAF204kUvz6ae-pYsA1UN2q9IzMIjkH8yFqjTE2Nuce2a%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DeTxrkdyc8QYFGPzpyEfgzW8ZJhk%253D"
+    },
+    {
       "title": "아플까 봐 안 움직이면 더 아프다? '공포-회피 모델' 정리",
       "category": "통증의 도미노를 끊어라",
       "date": "2026-12-10",
@@ -60,18 +67,11 @@
       "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FKPAGe%2FdJMcahttIue%2FAAAAAAAAAAAAAAAAAAAAADJhXuReOxO-AwvD2sqtTMa9k10MKMd3rKqtczkv6ciV%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DTudVWZhVZomSxRqIWqKp6JIkqpI%253D"
     },
     {
-      "title": "17년 만에 바뀐 근력운동 가이드라인, 정답 프로그램은 없다",
-      "category": "운동,영양,휴식 정보/운동 정보",
-      "date": "2026-11-20",
-      "url": "https://craz-hoon.tistory.com/entry/17%EB%85%84-%EB%A7%8C%EC%97%90-%EB%B0%94%EB%80%90-%EA%B7%BC%EB%A0%A5%EC%9A%B4%EB%8F%99-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8-%EC%A0%95%EB%8B%B5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%80-%EC%97%86%EB%8B%A4",
-      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fb0X5sR%2FdJMcagA12Va%2FAAAAAAAAAAAAAAAAAAAAACgPamIgOCwPzI6hGQxjQBX1W1nG-JvRX2EOaamlDyBV%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DCm9XuO1dEXC3gAw6WzX8XmyomYM%253D"
-    },
-    {
-      "title": "오버트레이닝, 며칠 쉬면 낫는다? 국제 합의문이 나눈 3단계",
-      "category": "운동,영양,휴식 정보/휴식 정보",
-      "date": "2025-06-26",
-      "url": "https://craz-hoon.tistory.com/entry/%EC%9A%B4%EB%8F%99%EC%9D%B4-%EB%8F%85%EC%9D%B4-%EB%90%9C%EB%8B%A4%EA%B3%A0-%EC%98%A4%EB%B2%84%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D-%EC%A6%9D%EC%83%81-5%EA%B0%80%EC%A7%80%EC%99%80-%EA%B8%B4%EA%B8%89-%ED%9C%B4%EC%8B%9D-%EC%B2%98%EB%B0%A9%EC%A0%84",
-      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FkwDnA%2FbtsOCPooJJw%2FAAAAAAAAAAAAAAAAAAAAADhweI--aULJHE-h-c6VFhRtgUL_IWNYRxXQWr2NmUyl%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DyB%252Fc2tNNN65gQG2nnrY9XAdW8Oo%253D"
+      "title": "최대심박수 '220-나이'는 틀렸다? 1만8천 명이 만든 208 공식",
+      "category": "트레이너를 위한 공부",
+      "date": "2026-12-01",
+      "url": "https://craz-hoon.tistory.com/entry/%EC%B5%9C%EB%8C%80%EC%8B%AC%EB%B0%95%EC%88%98-220-%EB%82%98%EC%9D%B4%EB%8A%94-%ED%8B%80%EB%A0%B8%EB%8B%A4-1%EB%A7%8C8%EC%B2%9C-%EB%AA%85%EC%9D%B4-%EB%A7%8C%EB%93%A0-208-%EA%B3%B5%EC%8B%9D",
+      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbDZ71A%2FdJMcacr5RJ4%2FAAAAAAAAAAAAAAAAAAAAAPgwK8Y5ipoyxAIfqXFsSzSlC37gmMCUpZcLE2jc3qeq%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DteiudyA2jqMiI3no4k0nB2BbzR8%253D"
     }
   ]
 }
