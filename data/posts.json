@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "posts": [
+    {
+      "title": "허리 아플 때 운동, 쉬어야 할까? 만성 요통 운동 완벽 가이드",
+      "category": "통증의 도미노를 끊어라",
+      "date": "2026-12-20",
+      "url": "https://craz-hoon.tistory.com/entry/%ED%97%88%EB%A6%AC-%EC%95%84%ED%94%8C-%EB%95%8C-%EC%9A%B4%EB%8F%99-%EC%89%AC%EC%96%B4%EC%95%BC-%ED%95%A0%EA%B9%8C-%EB%A7%8C%EC%84%B1-%EC%9A%94%ED%86%B5-%EC%9A%B4%EB%8F%99-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
+      "thumb": ""
+    },
     {
       "title": "간헐적 단식 16:8, 그냥 덜 먹는 것보다 살이 더 빠질까?",
       "category": "운동,영양,휴식 정보/영양 정보",
@@ -35,23 +42,9 @@
       "date": "2026-12-15",
       "url": "https://craz-hoon.tistory.com/entry/%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0-%EC%B2%B4%EC%A4%91%EC%9D%80-%EA%B7%B8%EB%8C%80%EB%A1%9C%EC%9D%B8%EB%8D%B0-%EB%AA%B8%EC%9D%B4-%EB%B0%94%EB%80%90%EB%8B%A4-%EA%B7%BC%EB%A0%A5%EC%9A%B4%EB%8F%99-%EB%A6%AC%EC%BB%B4%ED%8F%AC%EC%A7%80%EC%85%98-%EC%97%B0%EA%B5%AC-%EC%A0%95%EB%A6%AC",
       "thumb": ""
-    },
-    {
-      "title": "다이어트 시작하자 무릎이 아프다? 체중&middot;계단&middot;스쿼트 통증의 도미노",
-      "category": "통증의 도미노를 끊어라",
-      "date": "2026-12-14",
-      "url": "https://craz-hoon.tistory.com/entry/%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90-%EB%AC%B4%EB%A6%8E%EC%9D%B4-%EC%95%84%ED%94%84%EB%8B%A4-%EC%B2%B4%EC%A4%91%C2%B7%EA%B3%84%EB%8B%A8%C2%B7%EC%8A%A4%EC%BF%BC%ED%8A%B8-%ED%86%B5%EC%A6%9D%EC%9D%98-%EB%8F%84%EB%AF%B8%EB%85%B8",
-      "thumb": ""
     }
   ],
   "popular": [
-    {
-      "title": "2026-2027 피트니스 시장 트렌드 전망: 헬스장 폐업률 생존 전략과 AI 개인화 운동 총정리",
-      "category": "운동,영양,휴식 정보/기타 정보",
-      "date": "2026-08-26",
-      "url": "https://craz-hoon.tistory.com/entry/2026-2027-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-%EC%8B%9C%EC%9E%A5-%ED%8A%B8%EB%A0%8C%EB%93%9C-%EC%A0%84%EB%A7%9D-%ED%97%AC%EC%8A%A4%EC%9E%A5-%ED%8F%90%EC%97%85%EB%A5%A0-%EC%83%9D%EC%A1%B4-%EC%A0%84%EB%9E%B5%EA%B3%BC-AI-%EA%B0%9C%EC%9D%B8%ED%99%94-%EC%9A%B4%EB%8F%99-%EC%B4%9D%EC%A0%95%EB%A6%AC",
-      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FdXf46u%2FdJMcafHRkuO%2FAAAAAAAAAAAAAAAAAAAAAL3IJtdvemtt71LGHppHqyq209x1Soo6oEfuXZbLHcrG%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dbc%252FyGksWMxXmicACf9uLSj2aaQ8%253D"
-    },
     {
       "title": "탑세트·백오프 세트란? 무게·횟수 정하는 법 (1RM 100kg 예시)",
       "category": "운동,영양,휴식 정보/운동 정보",
@@ -60,18 +53,25 @@
       "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FespeYW%2Fbtsonw1YZOG%2FAAAAAAAAAAAAAAAAAAAAAF204kUvz6ae-pYsA1UN2q9IzMIjkH8yFqjTE2Nuce2a%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DeTxrkdyc8QYFGPzpyEfgzW8ZJhk%253D"
     },
     {
+      "title": "운동 자각도는 왜 6부터 시작할까? 보그 척도의 숨은 숫자 10",
+      "category": "트레이너를 위한 공부",
+      "date": "2026-12-08",
+      "url": "https://craz-hoon.tistory.com/entry/%EC%9A%B4%EB%8F%99-%EC%9E%90%EA%B0%81%EB%8F%84%EB%8A%94-%EC%99%9C-6%EB%B6%80%ED%84%B0-%EC%8B%9C%EC%9E%91%ED%95%A0%EA%B9%8C-%EB%B3%B4%EA%B7%B8-%EC%B2%99%EB%8F%84%EC%9D%98-%EC%88%A8%EC%9D%80-%EC%88%AB%EC%9E%90-10",
+      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F3GxdS%2FdJMcabfnNbM%2FAAAAAAAAAAAAAAAAAAAAACtgPCLXjhyeVaRd21bH2fbjIvaVUJCEz2f4F-oPI803%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D14ycWCakMShGS2kxV92fV%252FDpVy0%253D"
+    },
+    {
+      "title": "2026-2027 피트니스 시장 트렌드 전망: 헬스장 폐업률 생존 전략과 AI 개인화 운동 총정리",
+      "category": "운동,영양,휴식 정보/기타 정보",
+      "date": "2026-08-26",
+      "url": "https://craz-hoon.tistory.com/entry/2026-2027-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-%EC%8B%9C%EC%9E%A5-%ED%8A%B8%EB%A0%8C%EB%93%9C-%EC%A0%84%EB%A7%9D-%ED%97%AC%EC%8A%A4%EC%9E%A5-%ED%8F%90%EC%97%85%EB%A5%A0-%EC%83%9D%EC%A1%B4-%EC%A0%84%EB%9E%B5%EA%B3%BC-AI-%EA%B0%9C%EC%9D%B8%ED%99%94-%EC%9A%B4%EB%8F%99-%EC%B4%9D%EC%A0%95%EB%A6%AC",
+      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FdXf46u%2FdJMcafHRkuO%2FAAAAAAAAAAAAAAAAAAAAAL3IJtdvemtt71LGHppHqyq209x1Soo6oEfuXZbLHcrG%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dbc%252FyGksWMxXmicACf9uLSj2aaQ8%253D"
+    },
+    {
       "title": "헬스 처음 시작, 무엇부터? 첫 4주 근력운동 완벽 가이드",
       "category": "운동,영양,휴식 정보/운동 정보",
       "date": "2026-12-13",
       "url": "https://craz-hoon.tistory.com/entry/%ED%97%AC%EC%8A%A4-%EC%B2%98%EC%9D%8C-%EC%8B%9C%EC%9E%91-%EB%AC%B4%EC%97%87%EB%B6%80%ED%84%B0-%EC%B2%AB-4%EC%A3%BC-%EA%B7%BC%EB%A0%A5%EC%9A%B4%EB%8F%99-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
       "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbtTnxe%2FdJMcafoYmkw%2FAAAAAAAAAAAAAAAAAAAAAHkbiTDVoZ-9fqpcOG9gX7HKt0WcBpfveyEBvvttRJ6A%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DI6ubcywqx4AUmilIJdX5yid9QFQ%253D"
-    },
-    {
-      "title": "단백질은 한 번에 30g만 흡수된다? 100g 먹인 실험의 답",
-      "category": "운동,영양,휴식 정보/영양 정보",
-      "date": "2026-12-09",
-      "url": "https://craz-hoon.tistory.com/entry/%EB%8B%A8%EB%B0%B1%EC%A7%88%EC%9D%80-%ED%95%9C-%EB%B2%88%EC%97%90-30g%EB%A7%8C-%ED%9D%A1%EC%88%98%EB%90%9C%EB%8B%A4-100g-%EB%A8%B9%EC%9D%B8-%EC%8B%A4%ED%97%98%EC%9D%98-%EB%8B%B5",
-      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FeihUpN%2FdJMcajx1OnL%2FAAAAAAAAAAAAAAAAAAAAABKh7arq9u8X9d5t03IE2H8ejv0erooSVPYMYzW-v6L-%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D394Dk%252BBNcZM4hpgB0KCpywcP850%253D"
     }
   ]
 }
