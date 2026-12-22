@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "posts": [
+    {
+      "title": "[논문 리뷰] 가벼운 무게 25회로도 근육이 큰다? 49명 12주 실험 (Morton 2016)",
+      "category": "트레이너를 위한 공부",
+      "date": "2026-12-22",
+      "url": "https://craz-hoon.tistory.com/entry/%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0-%EA%B0%80%EB%B2%BC%EC%9A%B4-%EB%AC%B4%EA%B2%8C-25%ED%9A%8C%EB%A1%9C%EB%8F%84-%EA%B7%BC%EC%9C%A1%EC%9D%B4-%ED%81%B0%EB%8B%A4-49%EB%AA%85-12%EC%A3%BC-%EC%8B%A4%ED%97%98-Morton-2016",
+      "thumb": ""
+    },
     {
       "title": "새해 러닝 2주 만에 정강이가 아프다면? 거리보다 '늘리는 속도'",
       "category": "통증의 도미노를 끊어라",
@@ -35,13 +42,6 @@
       "date": "2026-12-17",
       "url": "https://craz-hoon.tistory.com/entry/40%EB%8C%80-%EA%B7%BC%EB%A0%A5%EC%9A%B4%EB%8F%99-%EC%A3%BC-%EB%AA%87-%EB%B2%88%EC%9D%B4%EB%A9%B4-%EC%B6%A9%EB%B6%84%ED%95%A0%EA%B9%8C-%EA%B7%BC%EA%B0%90%EC%86%8C%EB%A5%BC-%EB%A7%89%EB%8A%94-%EC%B5%9C%EC%86%8C%EB%9F%89",
       "thumb": ""
-    },
-    {
-      "title": "체지방 1kg 빼려면 몇 kcal? '7700kcal 법칙'이 빗나가는 이유",
-      "category": "운동,영양,휴식 정보/영양 정보",
-      "date": "2026-12-16",
-      "url": "https://craz-hoon.tistory.com/entry/%EC%B2%B4%EC%A7%80%EB%B0%A9-1kg-%EB%B9%BC%EB%A0%A4%EB%A9%B4-%EB%AA%87-kcal-7700kcal-%EB%B2%95%EC%B9%99%EC%9D%B4-%EB%B9%97%EB%82%98%EA%B0%80%EB%8A%94-%EC%9D%B4%EC%9C%A0",
-      "thumb": ""
     }
   ],
   "popular": [
@@ -67,11 +67,11 @@
       "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FespeYW%2Fbtsonw1YZOG%2FAAAAAAAAAAAAAAAAAAAAAF204kUvz6ae-pYsA1UN2q9IzMIjkH8yFqjTE2Nuce2a%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DeTxrkdyc8QYFGPzpyEfgzW8ZJhk%253D"
     },
     {
-      "title": "간헐적 단식 16:8, 그냥 덜 먹는 것보다 살이 더 빠질까?",
-      "category": "운동,영양,휴식 정보/영양 정보",
-      "date": "2026-12-19",
-      "url": "https://craz-hoon.tistory.com/entry/%EA%B0%84%ED%97%90%EC%A0%81-%EB%8B%A8%EC%8B%9D-168-%EA%B7%B8%EB%83%A5-%EB%8D%9C-%EB%A8%B9%EB%8A%94-%EA%B2%83%EB%B3%B4%EB%8B%A4-%EC%82%B4%EC%9D%B4-%EB%8D%94-%EB%B9%A0%EC%A7%88%EA%B9%8C",
-      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FYeWfC%2FdJMcacyWtT8%2FAAAAAAAAAAAAAAAAAAAAAMC7Bbq5bqtO8S2QnNTZLm3w09P7eSTRIxK48RN5A8Gl%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dm40lpFCyAAW%252BQk9W565inwfzCsI%253D"
+      "title": "허리 아플 때 운동, 쉬어야 할까? 만성 요통 운동 완벽 가이드",
+      "category": "통증의 도미노를 끊어라",
+      "date": "2026-12-20",
+      "url": "https://craz-hoon.tistory.com/entry/%ED%97%88%EB%A6%AC-%EC%95%84%ED%94%8C-%EB%95%8C-%EC%9A%B4%EB%8F%99-%EC%89%AC%EC%96%B4%EC%95%BC-%ED%95%A0%EA%B9%8C-%EB%A7%8C%EC%84%B1-%EC%9A%94%ED%86%B5-%EC%9A%B4%EB%8F%99-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
+      "thumb": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FyyP7E%2FdJMcajycqyG%2FAAAAAAAAAAAAAAAAAAAAAC1TLjGpf6_66dv2Jw0vmu2At38j6aLpTeI5Uvhya7El%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D3%252Fjf8jU0euL1CAonMW6K7chMvVQ%253D"
     }
   ]
 }
