@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "posts": [
+    {
+      "title": "다이어트엔 유산소일까 근력일까? 8개월 비교 연구가 고른 답",
+      "category": "운동,영양,휴식 정보/운동 정보",
+      "date": "2026-12-23",
+      "url": "https://craz-hoon.tistory.com/entry/%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%EC%97%94-%EC%9C%A0%EC%82%B0%EC%86%8C%EC%9D%BC%EA%B9%8C-%EA%B7%BC%EB%A0%A5%EC%9D%BC%EA%B9%8C-8%EA%B0%9C%EC%9B%94-%EB%B9%84%EA%B5%90-%EC%97%B0%EA%B5%AC%EA%B0%80-%EA%B3%A0%EB%A5%B8-%EB%8B%B5",
+      "thumb": ""
+    },
     {
       "title": "[논문 리뷰] 가벼운 무게 25회로도 근육이 큰다? 49명 12주 실험 (Morton 2016)",
       "category": "트레이너를 위한 공부",
@@ -34,13 +41,6 @@
       "category": "트레이너를 위한 공부",
       "date": "2026-12-18",
       "url": "https://craz-hoon.tistory.com/entry/%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0-%EA%B0%90%EB%9F%89-%EC%A4%91-%EA%B7%BC%EB%A0%A5%EC%9A%B4%EB%8F%99%EC%9D%84-%EB%8D%94%ED%95%98%EB%A9%B4-%EA%B7%BC%EC%9C%A1%EC%9D%B4-%EB%82%A8%EB%8A%94%EB%8B%A4-%EB%B9%84%EB%A7%8C-%EB%85%B8%EC%9D%B8-RCT-Villareal-2017-NEJM",
-      "thumb": ""
-    },
-    {
-      "title": "40대 근력운동, 주 몇 번이면 충분할까? 근감소를 막는 최소량",
-      "category": "시니어 건강 정보",
-      "date": "2026-12-17",
-      "url": "https://craz-hoon.tistory.com/entry/40%EB%8C%80-%EA%B7%BC%EB%A0%A5%EC%9A%B4%EB%8F%99-%EC%A3%BC-%EB%AA%87-%EB%B2%88%EC%9D%B4%EB%A9%B4-%EC%B6%A9%EB%B6%84%ED%95%A0%EA%B9%8C-%EA%B7%BC%EA%B0%90%EC%86%8C%EB%A5%BC-%EB%A7%89%EB%8A%94-%EC%B5%9C%EC%86%8C%EB%9F%89",
       "thumb": ""
     }
   ],
