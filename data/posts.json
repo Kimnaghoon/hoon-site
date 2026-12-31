@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "posts": [
+    {
+      "title": "발목 한 번 삐면 자꾸 또 삐는 이유? 인대보다 '균형 신경'이 먼저다",
+      "category": "통증의 도미노를 끊어라",
+      "date": "2026-12-31",
+      "url": "https://craz-hoon.tistory.com/entry/%EB%B0%9C%EB%AA%A9-%ED%95%9C-%EB%B2%88-%EC%82%90%EB%A9%B4-%EC%9E%90%EA%BE%B8-%EB%98%90-%EC%82%90%EB%8A%94-%EC%9D%B4%EC%9C%A0-%EC%9D%B8%EB%8C%80%EB%B3%B4%EB%8B%A4-%EA%B7%A0%ED%98%95-%EC%8B%A0%EA%B2%BD%EC%9D%B4-%EB%A8%BC%EC%A0%80%EB%8B%A4",
+      "thumb": ""
+    },
     {
       "title": "다이어트 중 잠을 줄이면 살이 덜 빠질까? 체중은 같아도 지방은 절반 이하",
       "category": "운동,영양,휴식 정보/휴식 정보",
@@ -34,13 +41,6 @@
       "category": "운동,영양,휴식 정보/영양 정보",
       "date": "2026-12-26",
       "url": "https://craz-hoon.tistory.com/entry/%EC%9A%B4%EB%8F%99-%ED%9B%84-30%EB%B6%84-%EC%95%88%EC%97%90-%EB%8B%A8%EB%B0%B1%EC%A7%88-%EC%95%88-%EB%A8%B9%EC%9C%BC%EB%A9%B4-%EC%86%90%ED%95%B4%EC%9D%BC%EA%B9%8C-23%EA%B0%9C-%EC%97%B0%EA%B5%AC-%EB%A9%94%ED%83%80%EB%B6%84%EC%84%9D%EC%9D%98-%EB%8B%B5",
-      "thumb": ""
-    },
-    {
-      "title": "[논문 리뷰] 하루 8시간 앉아도 괜찮은 사람들: 100만 명 분석 (Ekelund 2016, Lancet)",
-      "category": "트레이너를 위한 공부",
-      "date": "2026-12-25",
-      "url": "https://craz-hoon.tistory.com/entry/%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0-%ED%95%98%EB%A3%A8-8%EC%8B%9C%EA%B0%84-%EC%95%89%EC%95%84%EB%8F%84-%EA%B4%9C%EC%B0%AE%EC%9D%80-%EC%82%AC%EB%9E%8C%EB%93%A4-100%EB%A7%8C-%EB%AA%85-%EB%B6%84%EC%84%9D-Ekelund-2016-Lancet",
       "thumb": ""
     }
   ],
